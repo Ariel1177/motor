@@ -1,0 +1,6198 @@
+{
+  "version": "1.1",
+  "nombre": "BaseEjerciciosNICROSS_Extendida",
+  "ejercicios": [
+    {
+      "id": "sentadilla_barra_atras",
+      "nombre": "Sentadilla con barra atrás",
+      "grupoMuscular": [
+        "cuadriceps",
+        "gluteos"
+      ],
+      "musculosSecundarios": [
+        "isquios",
+        "core"
+      ],
+      "equipamiento": [
+        "barra olimpica",
+        "rack sentadilla"
+      ],
+      "equipamientoAlternativo": [],
+      "tipo": "fuerza",
+      "bloque": "principal",
+      "nivel": [
+        "N2",
+        "N3",
+        "N4"
+      ],
+      "objetivos": [
+        "fuerza",
+        "hipertrofia"
+      ],
+      "embarazoSeguro": false,
+      "contraindicaciones": [
+        "lesion rodilla severa",
+        "lesion lumbar severa"
+      ],
+      "programacion": {
+        "series": 4,
+        "repeticiones": {
+          "min": 6,
+          "max": 8
+        },
+        "intensidad": 85,
+        "velocidad": "controlada",
+        "tempoEjecucion": "3-1-2",
+        "descanso": 180
+      },
+      "zonaEnergetica": "alta",
+      "metodosCompatibles": [
+        "fuerza_basica",
+        "hipertrofia_progresiva",
+        "cluster"
+      ],
+      "fatiga": 10,
+      "complejidad": 8,
+      "demandaSNC": 9,
+      "metabolico": false,
+      "unilateral": false,
+      "requiereCalentamiento": true,
+      "progresionRecomendada": "carga",
+      "notas": "Ejercicio fundamental. Requiere técnica excelente. Activación previa obligatoria. No hacer más de 2 veces/semana en N1-N2."
+    },
+    {
+      "id": "sentadilla_frontal",
+      "nombre": "Sentadilla frontal",
+      "grupoMuscular": [
+        "piernas"
+      ],
+      "musculosSecundarios": [
+        "core",
+        "cuadriceps"
+      ],
+      "equipamiento": [
+        "barra olimpica",
+        "rack sentadilla"
+      ],
+      "tipo": "fuerza",
+      "bloque": "principal",
+      "nivel": [
+        "avanzado"
+      ],
+      "objetivos": [
+        "fuerza",
+        "hipertrofia"
+      ],
+      "embarazoSeguro": false,
+      "contraindicaciones": [
+        "lesion muñeca",
+        "lesion rodilla"
+      ],
+      "fatiga": 9,
+      "complejidad": 9,
+      "metabolico": false
+    },
+    {
+      "id": "goblet_squat_manc",
+      "nombre": "Goblet squat con mancuerna",
+      "grupoMuscular": [
+        "cuadriceps",
+        "gluteos"
+      ],
+      "musculosSecundarios": [
+        "core"
+      ],
+      "equipamiento": [
+        "mancuernas"
+      ],
+      "equipamientoAlternativo": [
+        "kettlebell"
+      ],
+      "tipo": "fuerza",
+      "bloque": "principal",
+      "nivel": [
+        "N1",
+        "N2",
+        "N3"
+      ],
+      "objetivos": [
+        "hipertrofia",
+        "salud",
+        "tecnica"
+      ],
+      "embarazoSeguro": true,
+      "contraindicaciones": [],
+      "programacion": {
+        "series": 3,
+        "repeticiones": {
+          "min": 10,
+          "max": 15
+        },
+        "intensidad": 60,
+        "velocidad": "controlada",
+        "tempoEjecucion": "2-1-2",
+        "descanso": 90
+      },
+      "zonaEnergetica": "media-baja",
+      "metodosCompatibles": [
+        "fuerza_basica",
+        "hipertrofia_progresiva"
+      ],
+      "fatiga": 6,
+      "complejidad": 5,
+      "demandaSNC": 4,
+      "metabolico": false,
+      "unilateral": false,
+      "requiereCalentamiento": true,
+      "progresionRecomendada": "volumen",
+      "notas": "Excelente para principiantes. Buena carpa de espalda. Ideal para aprender patrón. Progresión lineal simple."
+    },
+    {
+      "id": "sentadilla_sumo_barra",
+      "nombre": "Sentadilla sumo con barra",
+      "grupoMuscular": [
+        "piernas"
+      ],
+      "musculosSecundarios": [
+        "adductores",
+        "gluteos"
+      ],
+      "equipamiento": [
+        "barra olimpica",
+        "rack sentadilla"
+      ],
+      "tipo": "fuerza",
+      "bloque": "principal",
+      "nivel": [
+        "intermedio",
+        "avanzado"
+      ],
+      "objetivos": [
+        "hipertrofia"
+      ],
+      "embarazoSeguro": false,
+      "contraindicaciones": [
+        "lesion cadera"
+      ],
+      "fatiga": 8,
+      "complejidad": 7,
+      "metabolico": false
+    },
+    {
+      "id": "sentadilla_mancuernas",
+      "nombre": "Sentadilla con mancuernas",
+      "grupoMuscular": [
+        "piernas"
+      ],
+      "musculosSecundarios": [
+        "gluteos"
+      ],
+      "equipamiento": [
+        "mancuernas"
+      ],
+      "tipo": "fuerza",
+      "bloque": "principal",
+      "nivel": [
+        "principiante",
+        "intermedio"
+      ],
+      "objetivos": [
+        "salud",
+        "hipertrofia"
+      ],
+      "embarazoSeguro": true,
+      "contraindicaciones": [],
+      "fatiga": 5,
+      "complejidad": 4,
+      "metabolico": false
+    },
+    {
+      "id": "hack_squat_maquina",
+      "nombre": "Hack squat en máquina",
+      "grupoMuscular": [
+        "piernas"
+      ],
+      "musculosSecundarios": [
+        "cuadriceps"
+      ],
+      "equipamiento": [
+        "sillon de cuadriceps"
+      ],
+      "tipo": "fuerza",
+      "bloque": "principal",
+      "nivel": [
+        "principiante",
+        "intermedio"
+      ],
+      "objetivos": [
+        "hipertrofia"
+      ],
+      "embarazoSeguro": true,
+      "contraindicaciones": [
+        "lesion rodilla"
+      ],
+      "fatiga": 7,
+      "complejidad": 5,
+      "metabolico": false
+    },
+    {
+      "id": "sentadilla_bulgara_manc",
+      "nombre": "Sentadilla búlgara con mancuernas",
+      "grupoMuscular": [
+        "piernas"
+      ],
+      "musculosSecundarios": [
+        "gluteos"
+      ],
+      "equipamiento": [
+        "mancuernas",
+        "banco plano"
+      ],
+      "tipo": "fuerza",
+      "bloque": "principal",
+      "nivel": [
+        "intermedio"
+      ],
+      "objetivos": [
+        "hipertrofia"
+      ],
+      "embarazoSeguro": true,
+      "contraindicaciones": [
+        "lesion rodilla"
+      ],
+      "fatiga": 7,
+      "complejidad": 6,
+      "metabolico": false
+    },
+    {
+      "id": "sentadilla_box",
+      "nombre": "Sentadilla a cajón",
+      "grupoMuscular": [
+        "piernas"
+      ],
+      "musculosSecundarios": [
+        "gluteos"
+      ],
+      "equipamiento": [
+        "cajón pliométrico",
+        "barra olimpica"
+      ],
+      "tipo": "fuerza",
+      "bloque": "principal",
+      "nivel": [
+        "intermedio",
+        "avanzado"
+      ],
+      "objetivos": [
+        "fuerza"
+      ],
+      "embarazoSeguro": false,
+      "contraindicaciones": [
+        "lesion rodilla"
+      ],
+      "fatiga": 8,
+      "complejidad": 7,
+      "metabolico": false
+    },
+    {
+      "id": "zercher_squat",
+      "nombre": "Sentadilla Zercher",
+      "grupoMuscular": [
+        "piernas"
+      ],
+      "musculosSecundarios": [
+        "core",
+        "brazos"
+      ],
+      "equipamiento": [
+        "barra olimpica"
+      ],
+      "tipo": "fuerza",
+      "bloque": "principal",
+      "nivel": [
+        "avanzado"
+      ],
+      "objetivos": [
+        "fuerza",
+        "core"
+      ],
+      "embarazoSeguro": false,
+      "contraindicaciones": [
+        "lesion codo"
+      ],
+      "fatiga": 9,
+      "complejidad": 9,
+      "metabolico": false
+    },
+    {
+      "id": "sentadilla_overhead",
+      "nombre": "Sentadilla overhead con barra",
+      "grupoMuscular": [
+        "piernas"
+      ],
+      "musculosSecundarios": [
+        "hombros",
+        "core"
+      ],
+      "equipamiento": [
+        "barra olimpica",
+        "rack sentadilla"
+      ],
+      "tipo": "fuerza",
+      "bloque": "principal",
+      "nivel": [
+        "avanzado"
+      ],
+      "objetivos": [
+        "estabilidad",
+        "fuerza"
+      ],
+      "embarazoSeguro": false,
+      "contraindicaciones": [
+        "lesion hombro"
+      ],
+      "fatiga": 10,
+      "complejidad": 10,
+      "metabolico": false
+    },
+    {
+      "id": "sentadilla_pistol",
+      "nombre": "Pistol squat",
+      "grupoMuscular": [
+        "piernas"
+      ],
+      "musculosSecundarios": [
+        "core"
+      ],
+      "equipamiento": [],
+      "tipo": "fuerza",
+      "bloque": "principal",
+      "nivel": [
+        "avanzado"
+      ],
+      "objetivos": [
+        "fuerza",
+        "estabilidad"
+      ],
+      "embarazoSeguro": false,
+      "contraindicaciones": [
+        "lesion rodilla"
+      ],
+      "fatiga": 8,
+      "complejidad": 9,
+      "metabolico": false
+    },
+    {
+      "id": "sentadilla_con_bandas",
+      "nombre": "Sentadilla con bandas",
+      "grupoMuscular": [
+        "piernas"
+      ],
+      "musculosSecundarios": [
+        "gluteos"
+      ],
+      "equipamiento": [
+        "bandas"
+      ],
+      "tipo": "fuerza",
+      "bloque": "accesorio",
+      "nivel": [
+        "principiante",
+        "intermedio"
+      ],
+      "objetivos": [
+        "hipertrofia"
+      ],
+      "embarazoSeguro": true,
+      "contraindicaciones": [],
+      "fatiga": 5,
+      "complejidad": 4,
+      "metabolico": false
+    },
+    {
+      "id": "jump_squat",
+      "nombre": "Jump squat",
+      "grupoMuscular": [
+        "piernas"
+      ],
+      "musculosSecundarios": [
+        "gluteos"
+      ],
+      "equipamiento": [],
+      "tipo": "potencia",
+      "bloque": "potencia",
+      "nivel": [
+        "intermedio",
+        "avanzado"
+      ],
+      "objetivos": [
+        "potencia"
+      ],
+      "embarazoSeguro": false,
+      "contraindicaciones": [
+        "lesion rodilla"
+      ],
+      "fatiga": 9,
+      "complejidad": 6,
+      "metabolico": true
+    },
+    {
+      "id": "sentadilla_kettlebell",
+      "nombre": "Sentadilla con kettlebell",
+      "grupoMuscular": [
+        "piernas"
+      ],
+      "musculosSecundarios": [
+        "core"
+      ],
+      "equipamiento": [
+        "kettlebell"
+      ],
+      "tipo": "fuerza",
+      "bloque": "principal",
+      "nivel": [
+        "principiante",
+        "intermedio"
+      ],
+      "objetivos": [
+        "hipertrofia"
+      ],
+      "embarazoSeguro": true,
+      "contraindicaciones": [],
+      "fatiga": 6,
+      "complejidad": 5,
+      "metabolico": false
+    },
+    {
+      "id": "sissy_squat",
+      "nombre": "Sissy squat",
+      "grupoMuscular": [
+        "piernas"
+      ],
+      "musculosSecundarios": [
+        "cuadriceps"
+      ],
+      "equipamiento": [],
+      "tipo": "fuerza",
+      "bloque": "accesorio",
+      "nivel": [
+        "intermedio"
+      ],
+      "objetivos": [
+        "aislamiento"
+      ],
+      "embarazoSeguro": true,
+      "contraindicaciones": [
+        "lesion rodilla"
+      ],
+      "fatiga": 6,
+      "complejidad": 7,
+      "metabolico": false
+    },
+    {
+      "id": "peso_muerto_conv",
+      "nombre": "Peso muerto convencional",
+      "grupoMuscular": [
+        "espalda",
+        "gluteos"
+      ],
+      "musculosSecundarios": [
+        "isquios",
+        "core"
+      ],
+      "equipamiento": [
+        "barra olimpica"
+      ],
+      "equipamientoAlternativo": [],
+      "tipo": "fuerza",
+      "bloque": "principal",
+      "nivel": [
+        "N2",
+        "N3",
+        "N4"
+      ],
+      "objetivos": [
+        "fuerza"
+      ],
+      "embarazoSeguro": false,
+      "contraindicaciones": [
+        "lesion lumbar severa"
+      ],
+      "programacion": {
+        "series": 4,
+        "repeticiones": {
+          "min": 3,
+          "max": 6
+        },
+        "intensidad": 90,
+        "velocidad": "controlada",
+        "tempoEjecucion": "1-0-1",
+        "descanso": 240
+      },
+      "zonaEnergetica": "alta",
+      "metodosCompatibles": [
+        "fuerza_maxima",
+        "hipertrofia_progresiva",
+        "cluster"
+      ],
+      "fatiga": 10,
+      "complejidad": 9,
+      "demandaSNC": 10,
+      "metabolico": false,
+      "unilateral": false,
+      "requiereCalentamiento": true,
+      "progresionRecomendada": "carga",
+      "notas": "Ejercicio de máxima prioridad. Máxima demanda SNC. Nunca en fatiga acumulada. Descarga obligatoria cada 4-5 semanas. Solo 1 vez/semana en entrenamiento estructurado."
+    },
+    {
+      "id": "rdl_barra",
+      "nombre": "Romanian deadlift con barra",
+      "grupoMuscular": [
+        "piernas"
+      ],
+      "musculosSecundarios": [
+        "gluteos",
+        "espalda"
+      ],
+      "equipamiento": [
+        "barra olimpica"
+      ],
+      "tipo": "fuerza",
+      "bloque": "principal",
+      "nivel": [
+        "intermedio",
+        "avanzado"
+      ],
+      "objetivos": [
+        "hipertrofia"
+      ],
+      "embarazoSeguro": false,
+      "contraindicaciones": [
+        "lesion lumbar"
+      ],
+      "fatiga": 8,
+      "complejidad": 7,
+      "metabolico": false
+    },
+    {
+      "id": "good_morning_barra",
+      "nombre": "Good morning con barra",
+      "grupoMuscular": [
+        "piernas"
+      ],
+      "musculosSecundarios": [
+        "espalda baja",
+        "core"
+      ],
+      "equipamiento": [
+        "barra olimpica",
+        "rack sentadilla"
+      ],
+      "tipo": "fuerza",
+      "bloque": "principal",
+      "nivel": [
+        "avanzado"
+      ],
+      "objetivos": [
+        "fuerza"
+      ],
+      "embarazoSeguro": false,
+      "contraindicaciones": [
+        "lesion lumbar"
+      ],
+      "fatiga": 9,
+      "complejidad": 8,
+      "metabolico": false
+    },
+    {
+      "id": "hip_thrust_barra",
+      "nombre": "Hip thrust con barra",
+      "grupoMuscular": [
+        "gluteos"
+      ],
+      "musculosSecundarios": [
+        "isquios"
+      ],
+      "equipamiento": [
+        "barra olimpica",
+        "banco plano"
+      ],
+      "tipo": "fuerza",
+      "bloque": "principal",
+      "nivel": [
+        "intermedio"
+      ],
+      "objetivos": [
+        "hipertrofia"
+      ],
+      "embarazoSeguro": true,
+      "contraindicaciones": [],
+      "fatiga": 7,
+      "complejidad": 6,
+      "metabolico": false
+    },
+    {
+      "id": "kettle_swing",
+      "nombre": "Kettlebell swing",
+      "grupoMuscular": [
+        "gluteos"
+      ],
+      "musculosSecundarios": [
+        "core",
+        "espalda"
+      ],
+      "equipamiento": [
+        "kettlebell"
+      ],
+      "tipo": "metabolico",
+      "bloque": "metabolico",
+      "nivel": [
+        "intermedio",
+        "avanzado"
+      ],
+      "objetivos": [
+        "resistencia"
+      ],
+      "embarazoSeguro": false,
+      "contraindicaciones": [
+        "lesion lumbar"
+      ],
+      "fatiga": 8,
+      "complejidad": 6,
+      "metabolico": true
+    },
+    {
+      "id": "rdl_mancuernas",
+      "nombre": "Romanian deadlift con mancuernas",
+      "grupoMuscular": [
+        "piernas"
+      ],
+      "musculosSecundarios": [
+        "gluteos"
+      ],
+      "equipamiento": [
+        "mancuernas"
+      ],
+      "tipo": "fuerza",
+      "bloque": "principal",
+      "nivel": [
+        "principiante",
+        "intermedio"
+      ],
+      "objetivos": [
+        "hipertrofia"
+      ],
+      "embarazoSeguro": true,
+      "contraindicaciones": [],
+      "fatiga": 6,
+      "complejidad": 5,
+      "metabolico": false
+    },
+    {
+      "id": "good_morning_sentado",
+      "nombre": "Good morning sentado",
+      "grupoMuscular": [
+        "piernas"
+      ],
+      "musculosSecundarios": [
+        "espalda baja"
+      ],
+      "equipamiento": [
+        "barra olimpica",
+        "banco plano"
+      ],
+      "tipo": "fuerza",
+      "bloque": "accesorio",
+      "nivel": [
+        "intermedio"
+      ],
+      "objetivos": [
+        "fuerza"
+      ],
+      "embarazoSeguro": false,
+      "contraindicaciones": [
+        "lesion lumbar"
+      ],
+      "fatiga": 7,
+      "complejidad": 6,
+      "metabolico": false
+    },
+    {
+      "id": "pull_through_polea",
+      "nombre": "Pull through en polea baja",
+      "grupoMuscular": [
+        "gluteos"
+      ],
+      "musculosSecundarios": [
+        "isquios"
+      ],
+      "equipamiento": [
+        "polea baja"
+      ],
+      "tipo": "fuerza",
+      "bloque": "accesorio",
+      "nivel": [
+        "principiante",
+        "intermedio"
+      ],
+      "objetivos": [
+        "hipertrofia"
+      ],
+      "embarazoSeguro": true,
+      "contraindicaciones": [],
+      "fatiga": 5,
+      "complejidad": 4,
+      "metabolico": false
+    },
+    {
+      "id": "rdl_con_bandas",
+      "nombre": "Romanian deadlift con bandas",
+      "grupoMuscular": [
+        "piernas"
+      ],
+      "musculosSecundarios": [
+        "gluteos"
+      ],
+      "equipamiento": [
+        "bandas"
+      ],
+      "tipo": "fuerza",
+      "bloque": "accesorio",
+      "nivel": [
+        "principiante"
+      ],
+      "objetivos": [
+        "salud"
+      ],
+      "embarazoSeguro": true,
+      "contraindicaciones": [],
+      "fatiga": 4,
+      "complejidad": 4,
+      "metabolico": false
+    },
+    {
+      "id": "single_leg_rdl_manc",
+      "nombre": "Romanian deadlift unilateral mancuerna",
+      "grupoMuscular": [
+        "piernas"
+      ],
+      "musculosSecundarios": [
+        "gluteos",
+        "core"
+      ],
+      "equipamiento": [
+        "mancuernas"
+      ],
+      "tipo": "fuerza",
+      "bloque": "principal",
+      "nivel": [
+        "intermedio"
+      ],
+      "objetivos": [
+        "estabilidad"
+      ],
+      "embarazoSeguro": true,
+      "contraindicaciones": [
+        "lesion rodilla"
+      ],
+      "fatiga": 7,
+      "complejidad": 7,
+      "metabolico": false
+    },
+    {
+      "id": "glute_ham_raise",
+      "nombre": "Glute ham raise",
+      "grupoMuscular": [
+        "piernas"
+      ],
+      "musculosSecundarios": [
+        "gluteos"
+      ],
+      "equipamiento": [
+        "rack dominadas"
+      ],
+      "tipo": "fuerza",
+      "bloque": "accesorio",
+      "nivel": [
+        "avanzado"
+      ],
+      "objetivos": [
+        "fuerza"
+      ],
+      "embarazoSeguro": false,
+      "contraindicaciones": [
+        "lesion rodilla"
+      ],
+      "fatiga": 8,
+      "complejidad": 8,
+      "metabolico": false
+    },
+    {
+      "id": "back_extension",
+      "nombre": "Hiperextensiones",
+      "grupoMuscular": [
+        "piernas"
+      ],
+      "musculosSecundarios": [
+        "espalda baja"
+      ],
+      "equipamiento": [
+        "banco plano"
+      ],
+      "tipo": "fuerza",
+      "bloque": "accesorio",
+      "nivel": [
+        "principiante"
+      ],
+      "objetivos": [
+        "salud"
+      ],
+      "embarazoSeguro": true,
+      "contraindicaciones": [],
+      "fatiga": 5,
+      "complejidad": 4,
+      "metabolico": false
+    },
+    {
+      "id": "rdl_z",
+      "nombre": "Romanian deadlift con barra Z",
+      "grupoMuscular": [
+        "piernas"
+      ],
+      "musculosSecundarios": [
+        "gluteos"
+      ],
+      "equipamiento": [
+        "barra w de bisceps"
+      ],
+      "tipo": "fuerza",
+      "bloque": "principal",
+      "nivel": [
+        "intermedio"
+      ],
+      "objetivos": [
+        "hipertrofia"
+      ],
+      "embarazoSeguro": false,
+      "contraindicaciones": [
+        "lesion lumbar"
+      ],
+      "fatiga": 7,
+      "complejidad": 6,
+      "metabolico": false
+    },
+    {
+      "id": "cable_pull_through",
+      "nombre": "Cable pull through doble polea",
+      "grupoMuscular": [
+        "gluteos"
+      ],
+      "musculosSecundarios": [
+        "isquios"
+      ],
+      "equipamiento": [
+        "doble polea"
+      ],
+      "tipo": "fuerza",
+      "bloque": "accesorio",
+      "nivel": [
+        "intermedio"
+      ],
+      "objetivos": [
+        "hipertrofia"
+      ],
+      "embarazoSeguro": true,
+      "contraindicaciones": [],
+      "fatiga": 6,
+      "complejidad": 5,
+      "metabolico": false
+    },
+    {
+      "id": "stiff_leg_deadlift",
+      "nombre": "Stiff leg deadlift",
+      "grupoMuscular": [
+        "piernas"
+      ],
+      "musculosSecundarios": [
+        "isquios"
+      ],
+      "equipamiento": [
+        "barra olimpica"
+      ],
+      "tipo": "fuerza",
+      "bloque": "principal",
+      "nivel": [
+        "intermedio"
+      ],
+      "objetivos": [
+        "hipertrofia"
+      ],
+      "embarazoSeguro": false,
+      "contraindicaciones": [
+        "lesion lumbar"
+      ],
+      "fatiga": 8,
+      "complejidad": 7,
+      "metabolico": false
+    },
+    {
+      "id": "press_banca_barra",
+      "nombre": "Press de banca con barra",
+      "grupoMuscular": [
+        "pecho"
+      ],
+      "musculosSecundarios": [
+        "triceps",
+        "hombros"
+      ],
+      "equipamiento": [
+        "barra olimpica",
+        "banco plano",
+        "rack"
+      ],
+      "equipamientoAlternativo": [],
+      "tipo": "fuerza",
+      "bloque": "principal",
+      "nivel": [
+        "N1",
+        "N2",
+        "N3",
+        "N4"
+      ],
+      "objetivos": [
+        "hipertrofia",
+        "fuerza"
+      ],
+      "embarazoSeguro": false,
+      "contraindicaciones": [
+        "lesion hombro severa"
+      ],
+      "programacion": {
+        "series": 4,
+        "repeticiones": {
+          "min": 6,
+          "max": 10
+        },
+        "intensidad": 80,
+        "velocidad": "controlada",
+        "tempoEjecucion": "2-1-2",
+        "descanso": 150
+      },
+      "zonaEnergetica": "alta",
+      "metodosCompatibles": [
+        "fuerza_basica",
+        "hipertrofia_progresiva",
+        "series_descendentes"
+      ],
+      "fatiga": 8,
+      "complejidad": 7,
+      "demandaSNC": 7,
+      "metabolico": false,
+      "unilateral": false,
+      "requiereCalentamiento": true,
+      "progresionRecomendada": "carga",
+      "notas": "Ejercicio fundamental multi-articular. Buena progresión lineal. Crítico para desarrollo de tren superior. Requiere supervisión técnica."
+    },
+    {
+      "id": "press_manc_plano",
+      "nombre": "Press con mancuernas plano",
+      "grupoMuscular": [
+        "pecho"
+      ],
+      "musculosSecundarios": [
+        "triceps",
+        "hombros"
+      ],
+      "equipamiento": [
+        "mancuernas",
+        "banco plano"
+      ],
+      "tipo": "fuerza",
+      "bloque": "principal",
+      "nivel": [
+        "principiante",
+        "intermedio",
+        "avanzado"
+      ],
+      "objetivos": [
+        "hipertrofia",
+        "salud"
+      ],
+      "embarazoSeguro": true,
+      "contraindicaciones": [],
+      "fatiga": 6,
+      "complejidad": 5,
+      "metabolico": false
+    },
+    {
+      "id": "press_inclinado_barra",
+      "nombre": "Press inclinado con barra",
+      "grupoMuscular": [
+        "pecho"
+      ],
+      "musculosSecundarios": [
+        "hombros"
+      ],
+      "equipamiento": [
+        "barra olimpica",
+        "banco inclinado"
+      ],
+      "tipo": "fuerza",
+      "bloque": "principal",
+      "nivel": [
+        "intermedio",
+        "avanzado"
+      ],
+      "objetivos": [
+        "hipertrofia"
+      ],
+      "embarazoSeguro": false,
+      "contraindicaciones": [
+        "lesion hombro"
+      ],
+      "fatiga": 8,
+      "complejidad": 7,
+      "metabolico": false
+    },
+    {
+      "id": "press_manc_inclinado",
+      "nombre": "Press con mancuernas inclinado",
+      "grupoMuscular": [
+        "pecho"
+      ],
+      "musculosSecundarios": [
+        "hombros"
+      ],
+      "equipamiento": [
+        "mancuernas",
+        "banco inclinado"
+      ],
+      "tipo": "fuerza",
+      "bloque": "principal",
+      "nivel": [
+        "intermedio"
+      ],
+      "objetivos": [
+        "hipertrofia"
+      ],
+      "embarazoSeguro": true,
+      "contraindicaciones": [],
+      "fatiga": 7,
+      "complejidad": 6,
+      "metabolico": false
+    },
+    {
+      "id": "press_decline_barra",
+      "nombre": "Press declinado con barra",
+      "grupoMuscular": [
+        "pecho"
+      ],
+      "musculosSecundarios": [
+        "triceps"
+      ],
+      "equipamiento": [
+        "barra olimpica",
+        "banco inclinado"
+      ],
+      "tipo": "fuerza",
+      "bloque": "principal",
+      "nivel": [
+        "intermedio"
+      ],
+      "objetivos": [
+        "hipertrofia"
+      ],
+      "embarazoSeguro": false,
+      "contraindicaciones": [
+        "lesion hombro"
+      ],
+      "fatiga": 7,
+      "complejidad": 6,
+      "metabolico": false
+    },
+    {
+      "id": "aperturas_manc_plano",
+      "nombre": "Aperturas con mancuernas plano",
+      "grupoMuscular": [
+        "pecho"
+      ],
+      "musculosSecundarios": [],
+      "equipamiento": [
+        "mancuernas",
+        "banco plano"
+      ],
+      "tipo": "aislamiento",
+      "bloque": "accesorio",
+      "nivel": [
+        "principiante",
+        "intermedio"
+      ],
+      "objetivos": [
+        "hipertrofia"
+      ],
+      "embarazoSeguro": true,
+      "contraindicaciones": [
+        "lesion hombro"
+      ],
+      "fatiga": 5,
+      "complejidad": 4,
+      "metabolico": false
+    },
+    {
+      "id": "push_up",
+      "nombre": "Flexiones",
+      "grupoMuscular": [
+        "pecho"
+      ],
+      "musculosSecundarios": [
+        "triceps",
+        "core"
+      ],
+      "equipamiento": [],
+      "tipo": "fuerza",
+      "bloque": "principal",
+      "nivel": [
+        "principiante",
+        "intermedio"
+      ],
+      "objetivos": [
+        "fuerza"
+      ],
+      "embarazoSeguro": true,
+      "contraindicaciones": [],
+      "fatiga": 6,
+      "complejidad": 5,
+      "metabolico": false
+    },
+    {
+      "id": "press_polea_alta",
+      "nombre": "Press en polea alta unilateral",
+      "grupoMuscular": [
+        "pecho"
+      ],
+      "musculosSecundarios": [
+        "triceps"
+      ],
+      "equipamiento": [
+        "polea alta"
+      ],
+      "tipo": "fuerza",
+      "bloque": "accesorio",
+      "nivel": [
+        "intermedio"
+      ],
+      "objetivos": [
+        "hipertrofia"
+      ],
+      "embarazoSeguro": true,
+      "contraindicaciones": [],
+      "fatiga": 5,
+      "complejidad": 5,
+      "metabolico": false
+    },
+    {
+      "id": "cruces_polea",
+      "nombre": "Cruces en polea",
+      "grupoMuscular": [
+        "pecho"
+      ],
+      "musculosSecundarios": [],
+      "equipamiento": [
+        "doble polea"
+      ],
+      "tipo": "aislamiento",
+      "bloque": "accesorio",
+      "nivel": [
+        "principiante",
+        "intermedio"
+      ],
+      "objetivos": [
+        "definicion"
+      ],
+      "embarazoSeguro": true,
+      "contraindicaciones": [],
+      "fatiga": 4,
+      "complejidad": 4,
+      "metabolico": false
+    },
+    {
+      "id": "dips_pecho",
+      "nombre": "Fondos en paralelas pecho",
+      "grupoMuscular": [
+        "pecho"
+      ],
+      "musculosSecundarios": [
+        "triceps"
+      ],
+      "equipamiento": [
+        "rack dominadas"
+      ],
+      "tipo": "fuerza",
+      "bloque": "principal",
+      "nivel": [
+        "intermedio",
+        "avanzado"
+      ],
+      "objetivos": [
+        "fuerza"
+      ],
+      "embarazoSeguro": false,
+      "contraindicaciones": [
+        "lesion hombro"
+      ],
+      "fatiga": 9,
+      "complejidad": 7,
+      "metabolico": false
+    },
+    {
+      "id": "press_manc_decline",
+      "nombre": "Press con mancuernas declinado",
+      "grupoMuscular": [
+        "pecho"
+      ],
+      "musculosSecundarios": [
+        "triceps"
+      ],
+      "equipamiento": [
+        "mancuernas",
+        "banco inclinado"
+      ],
+      "tipo": "fuerza",
+      "bloque": "principal",
+      "nivel": [
+        "intermedio"
+      ],
+      "objetivos": [
+        "hipertrofia"
+      ],
+      "embarazoSeguro": true,
+      "contraindicaciones": [],
+      "fatiga": 7,
+      "complejidad": 6,
+      "metabolico": false
+    },
+    {
+      "id": "svend_press",
+      "nombre": "Svend press con disco",
+      "grupoMuscular": [
+        "pecho"
+      ],
+      "musculosSecundarios": [],
+      "equipamiento": [
+        "mancuernas"
+      ],
+      "tipo": "aislamiento",
+      "bloque": "accesorio",
+      "nivel": [
+        "principiante"
+      ],
+      "objetivos": [
+        "activacion"
+      ],
+      "embarazoSeguro": true,
+      "contraindicaciones": [],
+      "fatiga": 4,
+      "complejidad": 3,
+      "metabolico": false
+    },
+    {
+      "id": "push_up_diamante",
+      "nombre": "Flexiones diamante",
+      "grupoMuscular": [
+        "pecho"
+      ],
+      "musculosSecundarios": [
+        "triceps"
+      ],
+      "equipamiento": [],
+      "tipo": "fuerza",
+      "bloque": "accesorio",
+      "nivel": [
+        "intermedio"
+      ],
+      "objetivos": [
+        "fuerza"
+      ],
+      "embarazoSeguro": true,
+      "contraindicaciones": [],
+      "fatiga": 6,
+      "complejidad": 5,
+      "metabolico": false
+    },
+    {
+      "id": "fly_polea_baja",
+      "nombre": "Fly en polea baja",
+      "grupoMuscular": [
+        "pecho"
+      ],
+      "musculosSecundarios": [],
+      "equipamiento": [
+        "polea baja"
+      ],
+      "tipo": "aislamiento",
+      "bloque": "accesorio",
+      "nivel": [
+        "intermedio"
+      ],
+      "objetivos": [
+        "hipertrofia"
+      ],
+      "embarazoSeguro": true,
+      "contraindicaciones": [],
+      "fatiga": 5,
+      "complejidad": 5,
+      "metabolico": false
+    },
+    {
+      "id": "press_guillotina",
+      "nombre": "Press guillotina",
+      "grupoMuscular": [
+        "pecho"
+      ],
+      "musculosSecundarios": [
+        "triceps"
+      ],
+      "equipamiento": [
+        "barra olimpica",
+        "banco plano"
+      ],
+      "tipo": "fuerza",
+      "bloque": "principal",
+      "nivel": [
+        "avanzado"
+      ],
+      "objetivos": [
+        "hipertrofia"
+      ],
+      "embarazoSeguro": false,
+      "contraindicaciones": [
+        "lesion hombro"
+      ],
+      "fatiga": 8,
+      "complejidad": 8,
+      "metabolico": false
+    },
+    {
+      "id": "landmine_press",
+      "nombre": "Landmine press horizontal",
+      "grupoMuscular": [
+        "pecho"
+      ],
+      "musculosSecundarios": [
+        "hombros"
+      ],
+      "equipamiento": [
+        "barra olimpica"
+      ],
+      "tipo": "fuerza",
+      "bloque": "accesorio",
+      "nivel": [
+        "intermedio"
+      ],
+      "objetivos": [
+        "hipertrofia"
+      ],
+      "embarazoSeguro": true,
+      "contraindicaciones": [],
+      "fatiga": 6,
+      "complejidad": 6,
+      "metabolico": false
+    },
+    {
+      "id": "press_manc_unilateral",
+      "nombre": "Press mancuerna unilateral plano",
+      "grupoMuscular": [
+        "pecho"
+      ],
+      "musculosSecundarios": [
+        "core"
+      ],
+      "equipamiento": [
+        "mancuernas",
+        "banco plano"
+      ],
+      "tipo": "fuerza",
+      "bloque": "accesorio",
+      "nivel": [
+        "intermedio"
+      ],
+      "objetivos": [
+        "estabilidad"
+      ],
+      "embarazoSeguro": true,
+      "contraindicaciones": [],
+      "fatiga": 6,
+      "complejidad": 6,
+      "metabolico": false
+    },
+    {
+      "id": "deficit_push_up",
+      "nombre": "Flexiones deficit",
+      "grupoMuscular": [
+        "pecho"
+      ],
+      "musculosSecundarios": [
+        "triceps"
+      ],
+      "equipamiento": [],
+      "tipo": "fuerza",
+      "bloque": "principal",
+      "nivel": [
+        "intermedio"
+      ],
+      "objetivos": [
+        "fuerza"
+      ],
+      "embarazoSeguro": true,
+      "contraindicaciones": [],
+      "fatiga": 7,
+      "complejidad": 6,
+      "metabolico": false
+    },
+    {
+      "id": "butterfly_maquina",
+      "nombre": "Butterfly (pec deck)",
+      "grupoMuscular": [
+        "pecho"
+      ],
+      "musculosSecundarios": [],
+      "equipamiento": [
+        "sillon de cuadriceps"
+      ],
+      "tipo": "aislamiento",
+      "bloque": "accesorio",
+      "nivel": [
+        "principiante"
+      ],
+      "objetivos": [
+        "hipertrofia"
+      ],
+      "embarazoSeguro": true,
+      "contraindicaciones": [],
+      "fatiga": 4,
+      "complejidad": 3,
+      "metabolico": false
+    },
+    {
+      "id": "archer_push_up",
+      "nombre": "Flexiones archer",
+      "grupoMuscular": [
+        "pecho"
+      ],
+      "musculosSecundarios": [
+        "core"
+      ],
+      "equipamiento": [],
+      "tipo": "fuerza",
+      "bloque": "principal",
+      "nivel": [
+        "avanzado"
+      ],
+      "objetivos": [
+        "fuerza"
+      ],
+      "embarazoSeguro": false,
+      "contraindicaciones": [],
+      "fatiga": 8,
+      "complejidad": 8,
+      "metabolico": false
+    },
+    {
+      "id": "military_press_barra",
+      "nombre": "Military press con barra",
+      "grupoMuscular": [
+        "hombros"
+      ],
+      "musculosSecundarios": [
+        "triceps"
+      ],
+      "equipamiento": [
+        "barra olimpica",
+        "rack"
+      ],
+      "tipo": "fuerza",
+      "bloque": "principal",
+      "nivel": [
+        "intermedio",
+        "avanzado"
+      ],
+      "objetivos": [
+        "fuerza"
+      ],
+      "embarazoSeguro": false,
+      "contraindicaciones": [
+        "lesion hombro"
+      ],
+      "fatiga": 8,
+      "complejidad": 8,
+      "metabolico": false
+    },
+    {
+      "id": "press_manc_sentado",
+      "nombre": "Press con mancuernas sentado",
+      "grupoMuscular": [
+        "hombros"
+      ],
+      "musculosSecundarios": [
+        "triceps"
+      ],
+      "equipamiento": [
+        "mancuernas",
+        "banco plano"
+      ],
+      "tipo": "fuerza",
+      "bloque": "principal",
+      "nivel": [
+        "principiante",
+        "intermedio"
+      ],
+      "objetivos": [
+        "hipertrofia"
+      ],
+      "embarazoSeguro": true,
+      "contraindicaciones": [],
+      "fatiga": 6,
+      "complejidad": 5,
+      "metabolico": false
+    },
+    {
+      "id": "arnold_press",
+      "nombre": "Arnold press",
+      "grupoMuscular": [
+        "hombros"
+      ],
+      "musculosSecundarios": [
+        "triceps"
+      ],
+      "equipamiento": [
+        "mancuernas"
+      ],
+      "tipo": "fuerza",
+      "bloque": "principal",
+      "nivel": [
+        "intermedio"
+      ],
+      "objetivos": [
+        "hipertrofia"
+      ],
+      "embarazoSeguro": true,
+      "contraindicaciones": [
+        "lesion hombro"
+      ],
+      "fatiga": 7,
+      "complejidad": 7,
+      "metabolico": false
+    },
+    {
+      "id": "press_pie_barra",
+      "nombre": "Press militar de pie",
+      "grupoMuscular": [
+        "hombros"
+      ],
+      "musculosSecundarios": [
+        "core"
+      ],
+      "equipamiento": [
+        "barra olimpica"
+      ],
+      "tipo": "fuerza",
+      "bloque": "principal",
+      "nivel": [
+        "avanzado"
+      ],
+      "objetivos": [
+        "fuerza"
+      ],
+      "embarazoSeguro": false,
+      "contraindicaciones": [
+        "lesion lumbar"
+      ],
+      "fatiga": 9,
+      "complejidad": 8,
+      "metabolico": false
+    },
+    {
+      "id": "elevaciones_frontales_manc",
+      "nombre": "Elevaciones frontales mancuernas",
+      "grupoMuscular": [
+        "hombros"
+      ],
+      "musculosSecundarios": [],
+      "equipamiento": [
+        "mancuernas"
+      ],
+      "tipo": "aislamiento",
+      "bloque": "accesorio",
+      "nivel": [
+        "principiante"
+      ],
+      "objetivos": [
+        "hipertrofia"
+      ],
+      "embarazoSeguro": true,
+      "contraindicaciones": [],
+      "fatiga": 5,
+      "complejidad": 4,
+      "metabolico": false
+    },
+    {
+      "id": "press_polea_alta",
+      "nombre": "Press en polea alta",
+      "grupoMuscular": [
+        "hombros"
+      ],
+      "musculosSecundarios": [
+        "triceps"
+      ],
+      "equipamiento": [
+        "polea alta"
+      ],
+      "tipo": "fuerza",
+      "bloque": "accesorio",
+      "nivel": [
+        "intermedio"
+      ],
+      "objetivos": [
+        "hipertrofia"
+      ],
+      "embarazoSeguro": true,
+      "contraindicaciones": [],
+      "fatiga": 6,
+      "complejidad": 5,
+      "metabolico": false
+    },
+    {
+      "id": "pike_push_up",
+      "nombre": "Pike push up",
+      "grupoMuscular": [
+        "hombros"
+      ],
+      "musculosSecundarios": [
+        "triceps"
+      ],
+      "equipamiento": [],
+      "tipo": "fuerza",
+      "bloque": "principal",
+      "nivel": [
+        "intermedio"
+      ],
+      "objetivos": [
+        "fuerza"
+      ],
+      "embarazoSeguro": true,
+      "contraindicaciones": [],
+      "fatiga": 7,
+      "complejidad": 6,
+      "metabolico": false
+    },
+    {
+      "id": "elev_lateral_manc",
+      "nombre": "Elevaciones laterales mancuernas",
+      "grupoMuscular": [
+        "hombros"
+      ],
+      "musculosSecundarios": [],
+      "equipamiento": [
+        "mancuernas"
+      ],
+      "tipo": "aislamiento",
+      "bloque": "accesorio",
+      "nivel": [
+        "principiante"
+      ],
+      "objetivos": [
+        "hipertrofia"
+      ],
+      "embarazoSeguro": true,
+      "contraindicaciones": [],
+      "fatiga": 5,
+      "complejidad": 4,
+      "metabolico": false
+    },
+    {
+      "id": "z_press",
+      "nombre": "Z press con barra",
+      "grupoMuscular": [
+        "hombros"
+      ],
+      "musculosSecundarios": [
+        "core"
+      ],
+      "equipamiento": [
+        "barra olimpica",
+        "banco plano"
+      ],
+      "tipo": "fuerza",
+      "bloque": "principal",
+      "nivel": [
+        "avanzado"
+      ],
+      "objetivos": [
+        "estabilidad"
+      ],
+      "embarazoSeguro": false,
+      "contraindicaciones": [
+        "lesion lumbar"
+      ],
+      "fatiga": 9,
+      "complejidad": 9,
+      "metabolico": false
+    },
+    {
+      "id": "upright_row_barra_w",
+      "nombre": "Upright row con barra W",
+      "grupoMuscular": [
+        "hombros"
+      ],
+      "musculosSecundarios": [
+        "trapecios"
+      ],
+      "equipamiento": [
+        "barra w de bisceps"
+      ],
+      "tipo": "fuerza",
+      "bloque": "accesorio",
+      "nivel": [
+        "intermedio"
+      ],
+      "objetivos": [
+        "hipertrofia"
+      ],
+      "embarazoSeguro": false,
+      "contraindicaciones": [
+        "lesion hombro"
+      ],
+      "fatiga": 6,
+      "complejidad": 6,
+      "metabolico": false
+    },
+    {
+      "id": "face_pull",
+      "nombre": "Face pull polea",
+      "grupoMuscular": [
+        "hombros"
+      ],
+      "musculosSecundarios": [
+        "trapecios"
+      ],
+      "equipamiento": [
+        "polea alta"
+      ],
+      "tipo": "fuerza",
+      "bloque": "accesorio",
+      "nivel": [
+        "principiante"
+      ],
+      "objetivos": [
+        "salud"
+      ],
+      "embarazoSeguro": true,
+      "contraindicaciones": [],
+      "fatiga": 4,
+      "complejidad": 4,
+      "metabolico": false
+    },
+    {
+      "id": "press_landmine",
+      "nombre": "Landmine press vertical",
+      "grupoMuscular": [
+        "hombros"
+      ],
+      "musculosSecundarios": [
+        "core"
+      ],
+      "equipamiento": [
+        "barra olimpica"
+      ],
+      "tipo": "fuerza",
+      "bloque": "principal",
+      "nivel": [
+        "intermedio"
+      ],
+      "objetivos": [
+        "hipertrofia"
+      ],
+      "embarazoSeguro": true,
+      "contraindicaciones": [],
+      "fatiga": 7,
+      "complejidad": 6,
+      "metabolico": false
+    },
+    {
+      "id": "handstand_push_up",
+      "nombre": "Handstand push up",
+      "grupoMuscular": [
+        "hombros"
+      ],
+      "musculosSecundarios": [
+        "triceps"
+      ],
+      "equipamiento": [
+        "rack dominadas"
+      ],
+      "tipo": "fuerza",
+      "bloque": "principal",
+      "nivel": [
+        "avanzado"
+      ],
+      "objetivos": [
+        "fuerza"
+      ],
+      "embarazoSeguro": false,
+      "contraindicaciones": [
+        "lesion hombro"
+      ],
+      "fatiga": 10,
+      "complejidad": 9,
+      "metabolico": false
+    },
+    {
+      "id": "elev_posterior_manc",
+      "nombre": "Elevaciones posteriores mancuernas",
+      "grupoMuscular": [
+        "hombros"
+      ],
+      "musculosSecundarios": [],
+      "equipamiento": [
+        "mancuernas"
+      ],
+      "tipo": "aislamiento",
+      "bloque": "accesorio",
+      "nivel": [
+        "principiante"
+      ],
+      "objetivos": [
+        "hipertrofia"
+      ],
+      "embarazoSeguro": true,
+      "contraindicaciones": [],
+      "fatiga": 5,
+      "complejidad": 4,
+      "metabolico": false
+    },
+    {
+      "id": "press_kettlebell",
+      "nombre": "Press kettlebell unilateral",
+      "grupoMuscular": [
+        "hombros"
+      ],
+      "musculosSecundarios": [
+        "core"
+      ],
+      "equipamiento": [
+        "kettlebell"
+      ],
+      "tipo": "fuerza",
+      "bloque": "accesorio",
+      "nivel": [
+        "intermedio"
+      ],
+      "objetivos": [
+        "estabilidad"
+      ],
+      "embarazoSeguro": true,
+      "contraindicaciones": [],
+      "fatiga": 6,
+      "complejidad": 6,
+      "metabolico": false
+    },
+    {
+      "id": "remo_polea_baja",
+      "nombre": "Remo en polea baja",
+      "grupoMuscular": [
+        "espalda"
+      ],
+      "musculosSecundarios": [
+        "biceps"
+      ],
+      "equipamiento": [
+        "polea baja"
+      ],
+      "equipamientoAlternativo": [],
+      "tipo": "fuerza",
+      "bloque": "principal",
+      "nivel": [
+        "N1",
+        "N2",
+        "N3",
+        "N4"
+      ],
+      "objetivos": [
+        "hipertrofia",
+        "salud"
+      ],
+      "embarazoSeguro": true,
+      "contraindicaciones": [],
+      "programacion": {
+        "series": 4,
+        "repeticiones": {
+          "min": 8,
+          "max": 12
+        },
+        "intensidad": 75,
+        "velocidad": "controlada",
+        "tempoEjecucion": "2-1-2",
+        "descanso": 120
+      },
+      "zonaEnergetica": "media",
+      "metodosCompatibles": [
+        "fuerza_basica",
+        "hipertrofia_progresiva"
+      ],
+      "fatiga": 5,
+      "complejidad": 4,
+      "demandaSNC": 4,
+      "metabolico": false,
+      "unilateral": false,
+      "requiereCalentamiento": false,
+      "progresionRecomendada": "volumen",
+      "notas": "Ejercicio accesible. Buena opción para principiantes. Versátil e ideal para progresión. Bajo riesgo de lesión."
+    },
+    {
+      "id": "remo_manc_unilateral",
+      "nombre": "Remo con mancuerna unilateral",
+      "grupoMuscular": [
+        "espalda"
+      ],
+      "musculosSecundarios": [
+        "biceps"
+      ],
+      "equipamiento": [
+        "mancuernas",
+        "banco plano"
+      ],
+      "tipo": "fuerza",
+      "bloque": "principal",
+      "nivel": [
+        "principiante",
+        "intermedio"
+      ],
+      "objetivos": [
+        "hipertrofia"
+      ],
+      "embarazoSeguro": true,
+      "contraindicaciones": [],
+      "fatiga": 6,
+      "complejidad": 5,
+      "metabolico": false
+    },
+    {
+      "id": "remo_barra",
+      "nombre": "Remo con barra",
+      "grupoMuscular": [
+        "espalda"
+      ],
+      "musculosSecundarios": [
+        "biceps"
+      ],
+      "equipamiento": [
+        "barra olimpica"
+      ],
+      "equipamientoAlternativo": [],
+      "tipo": "fuerza",
+      "bloque": "principal",
+      "nivel": [
+        "N2",
+        "N3",
+        "N4"
+      ],
+      "objetivos": [
+        "fuerza",
+        "hipertrofia"
+      ],
+      "embarazoSeguro": false,
+      "contraindicaciones": [
+        "lesion lumbar severa"
+      ],
+      "programacion": {
+        "series": 4,
+        "repeticiones": {
+          "min": 6,
+          "max": 10
+        },
+        "intensidad": 82,
+        "velocidad": "controlada",
+        "tempoEjecucion": "2-1-2",
+        "descanso": 150
+      },
+      "zonaEnergetica": "alta",
+      "metodosCompatibles": [
+        "fuerza_basica",
+        "hipertrofia_progresiva",
+        "series_descendentes"
+      ],
+      "fatiga": 8,
+      "complejidad": 7,
+      "demandaSNC": 8,
+      "metabolico": false,
+      "unilateral": false,
+      "requiereCalentamiento": true,
+      "progresionRecomendada": "carga",
+      "notas": "Ejercicio fundamental. Requiere técnica impecable. Alto reclutamiento de SNC. Crítico para desarrollo de espalda. Máxima intensidad recomendada."
+    },
+    {
+      "id": "remo_invertido",
+      "nombre": "Remo invertido",
+      "grupoMuscular": [
+        "espalda"
+      ],
+      "musculosSecundarios": [
+        "biceps"
+      ],
+      "equipamiento": [
+        "rack dominadas",
+        "barra romana"
+      ],
+      "tipo": "fuerza",
+      "bloque": "principal",
+      "nivel": [
+        "principiante",
+        "intermedio"
+      ],
+      "objetivos": [
+        "fuerza"
+      ],
+      "embarazoSeguro": true,
+      "contraindicaciones": [],
+      "fatiga": 6,
+      "complejidad": 5,
+      "metabolico": false
+    },
+    {
+      "id": "face_pull",
+      "nombre": "Face pull",
+      "grupoMuscular": [
+        "espalda"
+      ],
+      "musculosSecundarios": [
+        "hombros"
+      ],
+      "equipamiento": [
+        "polea alta"
+      ],
+      "tipo": "fuerza",
+      "bloque": "accesorio",
+      "nivel": [
+        "principiante"
+      ],
+      "objetivos": [
+        "salud"
+      ],
+      "embarazoSeguro": true,
+      "contraindicaciones": [],
+      "fatiga": 4,
+      "complejidad": 4,
+      "metabolico": false
+    },
+    {
+      "id": "remo_t_bar",
+      "nombre": "Remo T-bar",
+      "grupoMuscular": [
+        "espalda"
+      ],
+      "musculosSecundarios": [
+        "biceps"
+      ],
+      "equipamiento": [
+        "barra olimpica"
+      ],
+      "tipo": "fuerza",
+      "bloque": "principal",
+      "nivel": [
+        "intermedio"
+      ],
+      "objetivos": [
+        "hipertrofia"
+      ],
+      "embarazoSeguro": false,
+      "contraindicaciones": [
+        "lesion lumbar"
+      ],
+      "fatiga": 8,
+      "complejidad": 7,
+      "metabolico": false
+    },
+    {
+      "id": "remo_s sentado_polea",
+      "nombre": "Remo sentado polea",
+      "grupoMuscular": [
+        "espalda"
+      ],
+      "musculosSecundarios": [
+        "biceps"
+      ],
+      "equipamiento": [
+        "polea baja"
+      ],
+      "tipo": "fuerza",
+      "bloque": "principal",
+      "nivel": [
+        "principiante"
+      ],
+      "objetivos": [
+        "hipertrofia"
+      ],
+      "embarazoSeguro": true,
+      "contraindicaciones": [],
+      "fatiga": 5,
+      "complejidad": 4,
+      "metabolico": false
+    },
+    {
+      "id": "remo_manc_inclinado",
+      "nombre": "Remo mancuerna inclinado",
+      "grupoMuscular": [
+        "espalda"
+      ],
+      "musculosSecundarios": [
+        "biceps"
+      ],
+      "equipamiento": [
+        "mancuernas",
+        "banco inclinado"
+      ],
+      "tipo": "fuerza",
+      "bloque": "accesorio",
+      "nivel": [
+        "intermedio"
+      ],
+      "objetivos": [
+        "hipertrofia"
+      ],
+      "embarazoSeguro": true,
+      "contraindicaciones": [],
+      "fatiga": 6,
+      "complejidad": 5,
+      "metabolico": false
+    },
+    {
+      "id": "remo_con_bandas",
+      "nombre": "Remo con bandas",
+      "grupoMuscular": [
+        "espalda"
+      ],
+      "musculosSecundarios": [
+        "biceps"
+      ],
+      "equipamiento": [
+        "bandas"
+      ],
+      "tipo": "fuerza",
+      "bloque": "accesorio",
+      "nivel": [
+        "principiante"
+      ],
+      "objetivos": [
+        "salud"
+      ],
+      "embarazoSeguro": true,
+      "contraindicaciones": [],
+      "fatiga": 4,
+      "complejidad": 3,
+      "metabolico": false
+    },
+    {
+      "id": "inverted_row_pies_elev",
+      "nombre": "Remo invertido pies elevados",
+      "grupoMuscular": [
+        "espalda"
+      ],
+      "musculosSecundarios": [
+        "biceps"
+      ],
+      "equipamiento": [
+        "rack dominadas"
+      ],
+      "tipo": "fuerza",
+      "bloque": "principal",
+      "nivel": [
+        "intermedio"
+      ],
+      "objetivos": [
+        "fuerza"
+      ],
+      "embarazoSeguro": true,
+      "contraindicaciones": [],
+      "fatiga": 7,
+      "complejidad": 6,
+      "metabolico": false
+    },
+    {
+      "id": "yates_remo",
+      "nombre": "Remo Yates",
+      "grupoMuscular": [
+        "espalda"
+      ],
+      "musculosSecundarios": [
+        "biceps"
+      ],
+      "equipamiento": [
+        "barra olimpica"
+      ],
+      "tipo": "fuerza",
+      "bloque": "principal",
+      "nivel": [
+        "avanzado"
+      ],
+      "objetivos": [
+        "hipertrofia"
+      ],
+      "embarazoSeguro": false,
+      "contraindicaciones": [
+        "lesion lumbar"
+      ],
+      "fatiga": 8,
+      "complejidad": 7,
+      "metabolico": false
+    },
+    {
+      "id": "single_arm_cable_row",
+      "nombre": "Remo unilateral polea",
+      "grupoMuscular": [
+        "espalda"
+      ],
+      "musculosSecundarios": [
+        "biceps"
+      ],
+      "equipamiento": [
+        "polea baja"
+      ],
+      "tipo": "fuerza",
+      "bloque": "accesorio",
+      "nivel": [
+        "intermedio"
+      ],
+      "objetivos": [
+        "hipertrofia"
+      ],
+      "embarazoSeguro": true,
+      "contraindicaciones": [],
+      "fatiga": 5,
+      "complejidad": 5,
+      "metabolico": false
+    },
+    {
+      "id": "prone_row_manc",
+      "nombre": "Remo prono mancuernas",
+      "grupoMuscular": [
+        "espalda"
+      ],
+      "musculosSecundarios": [
+        "biceps"
+      ],
+      "equipamiento": [
+        "mancuernas",
+        "banco plano"
+      ],
+      "tipo": "fuerza",
+      "bloque": "accesorio",
+      "nivel": [
+        "intermedio"
+      ],
+      "objetivos": [
+        "hipertrofia"
+      ],
+      "embarazoSeguro": true,
+      "contraindicaciones": [],
+      "fatiga": 6,
+      "complejidad": 5,
+      "metabolico": false
+    },
+    {
+      "id": "bent_over_reverse_fly",
+      "nombre": "Reverse fly inclinado",
+      "grupoMuscular": [
+        "espalda"
+      ],
+      "musculosSecundarios": [
+        "hombros"
+      ],
+      "equipamiento": [
+        "mancuernas"
+      ],
+      "tipo": "aislamiento",
+      "bloque": "accesorio",
+      "nivel": [
+        "principiante"
+      ],
+      "objetivos": [
+        "hipertrofia"
+      ],
+      "embarazoSeguro": true,
+      "contraindicaciones": [],
+      "fatiga": 5,
+      "complejidad": 5,
+      "metabolico": false
+    },
+    {
+      "id": "meadow_row",
+      "nombre": "Meadow row",
+      "grupoMuscular": [
+        "espalda"
+      ],
+      "musculosSecundarios": [
+        "biceps"
+      ],
+      "equipamiento": [
+        "barra olimpica"
+      ],
+      "tipo": "fuerza",
+      "bloque": "accesorio",
+      "nivel": [
+        "intermedio"
+      ],
+      "objetivos": [
+        "hipertrofia"
+      ],
+      "embarazoSeguro": false,
+      "contraindicaciones": [
+        "lesion lumbar"
+      ],
+      "fatiga": 7,
+      "complejidad": 7,
+      "metabolico": false
+    },
+    {
+      "id": "seal_row",
+      "nombre": "Seal row",
+      "grupoMuscular": [
+        "espalda"
+      ],
+      "musculosSecundarios": [
+        "biceps"
+      ],
+      "equipamiento": [
+        "banco plano",
+        "mancuernas"
+      ],
+      "tipo": "fuerza",
+      "bloque": "accesorio",
+      "nivel": [
+        "intermedio"
+      ],
+      "objetivos": [
+        "hipertrofia"
+      ],
+      "embarazoSeguro": true,
+      "contraindicaciones": [],
+      "fatiga": 6,
+      "complejidad": 5,
+      "metabolico": false
+    },
+    {
+      "id": "band_pull_apart",
+      "nombre": "Band pull apart",
+      "grupoMuscular": [
+        "espalda"
+      ],
+      "musculosSecundarios": [
+        "hombros"
+      ],
+      "equipamiento": [
+        "bandas"
+      ],
+      "tipo": "fuerza",
+      "bloque": "accesorio",
+      "nivel": [
+        "principiante"
+      ],
+      "objetivos": [
+        "salud"
+      ],
+      "embarazoSeguro": true,
+      "contraindicaciones": [],
+      "fatiga": 3,
+      "complejidad": 3,
+      "metabolico": false
+    },
+    {
+      "id": "inverted_row_supino",
+      "nombre": "Remo invertido supino",
+      "grupoMuscular": [
+        "espalda"
+      ],
+      "musculosSecundarios": [
+        "biceps"
+      ],
+      "equipamiento": [
+        "rack dominadas"
+      ],
+      "tipo": "fuerza",
+      "bloque": "principal",
+      "nivel": [
+        "principiante"
+      ],
+      "objetivos": [
+        "fuerza"
+      ],
+      "embarazoSeguro": true,
+      "contraindicaciones": [],
+      "fatiga": 5,
+      "complejidad": 4,
+      "metabolico": false
+    },
+    {
+      "id": "low_row_doble_polea",
+      "nombre": "Low row doble polea",
+      "grupoMuscular": [
+        "espalda"
+      ],
+      "musculosSecundarios": [
+        "biceps"
+      ],
+      "equipamiento": [
+        "doble polea"
+      ],
+      "tipo": "fuerza",
+      "bloque": "principal",
+      "nivel": [
+        "intermedio"
+      ],
+      "objetivos": [
+        "hipertrofia"
+      ],
+      "embarazoSeguro": true,
+      "contraindicaciones": [],
+      "fatiga": 6,
+      "complejidad": 5,
+      "metabolico": false
+    },
+    {
+      "id": " renegade_row",
+      "nombre": "Renegade row",
+      "grupoMuscular": [
+        "espalda"
+      ],
+      "musculosSecundarios": [
+        "core"
+      ],
+      "equipamiento": [
+        "mancuernas"
+      ],
+      "tipo": "fuerza",
+      "bloque": "accesorio",
+      "nivel": [
+        "intermedio"
+      ],
+      "objetivos": [
+        "estabilidad"
+      ],
+      "embarazoSeguro": false,
+      "contraindicaciones": [
+        "lesion muñeca"
+      ],
+      "fatiga": 7,
+      "complejidad": 7,
+      "metabolico": false
+    },
+    {
+      "id": "dominadas",
+      "nombre": "Dominadas",
+      "grupoMuscular": [
+        "espalda"
+      ],
+      "musculosSecundarios": [
+        "biceps",
+        "core"
+      ],
+      "equipamiento": [
+        "rack dominadas"
+      ],
+      "equipamientoAlternativo": [
+        "barra fija"
+      ],
+      "tipo": "fuerza",
+      "bloque": "principal",
+      "nivel": [
+        "N2",
+        "N3",
+        "N4"
+      ],
+      "objetivos": [
+        "fuerza",
+        "hipertrofia"
+      ],
+      "embarazoSeguro": false,
+      "contraindicaciones": [
+        "lesion hombro severa"
+      ],
+      "programacion": {
+        "series": 4,
+        "repeticiones": {
+          "min": 5,
+          "max": 10
+        },
+        "intensidad": 87,
+        "velocidad": "controlada",
+        "tempoEjecucion": "2-0-2",
+        "descanso": 180
+      },
+      "zonaEnergetica": "alta",
+      "metodosCompatibles": [
+        "fuerza_maxima",
+        "hipertrofia_progresiva",
+        "series_descendentes",
+        "rest_pause"
+      ],
+      "fatiga": 9,
+      "complejidad": 8,
+      "demandaSNC": 9,
+      "metabolico": false,
+      "unilateral": false,
+      "requiereCalentamiento": true,
+      "progresionRecomendada": "carga",
+      "notas": "Ejercicio de máxima prioridad en fuerza. Alto reclutamiento SNC. Máxima demanda física. Fundamental. Requiere dominio técnico. Progresión con carga adicional."
+    },
+    {
+      "id": "jalones_polea_alta",
+      "nombre": "Jalones al pecho polea alta",
+      "grupoMuscular": [
+        "espalda"
+      ],
+      "musculosSecundarios": [
+        "biceps"
+      ],
+      "equipamiento": [
+        "polea alta"
+      ],
+      "tipo": "fuerza",
+      "bloque": "principal",
+      "nivel": [
+        "principiante",
+        "intermedio"
+      ],
+      "objetivos": [
+        "hipertrofia"
+      ],
+      "embarazoSeguro": true,
+      "contraindicaciones": [],
+      "fatiga": 6,
+      "complejidad": 5,
+      "metabolico": false
+    },
+    {
+      "id": "dominadas_asistidas",
+      "nombre": "Dominadas asistidas banda",
+      "grupoMuscular": [
+        "espalda"
+      ],
+      "musculosSecundarios": [
+        "biceps"
+      ],
+      "equipamiento": [
+        "rack dominadas",
+        "bandas"
+      ],
+      "tipo": "fuerza",
+      "bloque": "principal",
+      "nivel": [
+        "principiante",
+        "intermedio"
+      ],
+      "objetivos": [
+        "fuerza"
+      ],
+      "embarazoSeguro": true,
+      "contraindicaciones": [],
+      "fatiga": 7,
+      "complejidad": 6,
+      "metabolico": false
+    },
+    {
+      "id": "chin_up",
+      "nombre": "Chin up supino",
+      "grupoMuscular": [
+        "espalda"
+      ],
+      "musculosSecundarios": [
+        "biceps"
+      ],
+      "equipamiento": [
+        "rack dominadas"
+      ],
+      "tipo": "fuerza",
+      "bloque": "principal",
+      "nivel": [
+        "intermedio"
+      ],
+      "objetivos": [
+        "hipertrofia"
+      ],
+      "embarazoSeguro": false,
+      "contraindicaciones": [
+        "lesion hombro"
+      ],
+      "fatiga": 8,
+      "complejidad": 7,
+      "metabolico": false
+    },
+    {
+      "id": "jalon_invertido",
+      "nombre": "Jalón invertido polea",
+      "grupoMuscular": [
+        "espalda"
+      ],
+      "musculosSecundarios": [
+        "biceps"
+      ],
+      "equipamiento": [
+        "polea alta"
+      ],
+      "tipo": "fuerza",
+      "bloque": "accesorio",
+      "nivel": [
+        "principiante"
+      ],
+      "objetivos": [
+        "hipertrofia"
+      ],
+      "embarazoSeguro": true,
+      "contraindicaciones": [],
+      "fatiga": 5,
+      "complejidad": 4,
+      "metabolico": false
+    },
+    {
+      "id": "dominadas_neutro",
+      "nombre": "Dominadas agarre neutro",
+      "grupoMuscular": [
+        "espalda"
+      ],
+      "musculosSecundarios": [
+        "biceps"
+      ],
+      "equipamiento": [
+        "rack dominadas"
+      ],
+      "tipo": "fuerza",
+      "bloque": "principal",
+      "nivel": [
+        "intermedio"
+      ],
+      "objetivos": [
+        "fuerza"
+      ],
+      "embarazoSeguro": false,
+      "contraindicaciones": [
+        "lesion hombro"
+      ],
+      "fatiga": 8,
+      "complejidad": 7,
+      "metabolico": false
+    },
+    {
+      "id": "lat_pulldown_unilateral",
+      "nombre": "Jalón unilateral polea",
+      "grupoMuscular": [
+        "espalda"
+      ],
+      "musculosSecundarios": [
+        "biceps"
+      ],
+      "equipamiento": [
+        "polea alta"
+      ],
+      "tipo": "fuerza",
+      "bloque": "accesorio",
+      "nivel": [
+        "intermedio"
+      ],
+      "objetivos": [
+        "hipertrofia"
+      ],
+      "embarazoSeguro": true,
+      "contraindicaciones": [],
+      "fatiga": 6,
+      "complejidad": 6,
+      "metabolico": false
+    },
+    {
+      "id": "straight_arm_pulldown",
+      "nombre": "Pulldown brazos rectos",
+      "grupoMuscular": [
+        "espalda"
+      ],
+      "musculosSecundarios": [],
+      "equipamiento": [
+        "polea alta"
+      ],
+      "tipo": "aislamiento",
+      "bloque": "accesorio",
+      "nivel": [
+        "principiante"
+      ],
+      "objetivos": [
+        "hipertrofia"
+      ],
+      "embarazoSeguro": true,
+      "contraindicaciones": [],
+      "fatiga": 5,
+      "complejidad": 5,
+      "metabolico": false
+    },
+    {
+      "id": "kipping_pull_up",
+      "nombre": "Kipping pull up",
+      "grupoMuscular": [
+        "espalda"
+      ],
+      "musculosSecundarios": [
+        "core"
+      ],
+      "equipamiento": [
+        "rack dominadas"
+      ],
+      "tipo": "metabolico",
+      "bloque": "metabolico",
+      "nivel": [
+        "avanzado"
+      ],
+      "objetivos": [
+        "resistencia"
+      ],
+      "embarazoSeguro": false,
+      "contraindicaciones": [
+        "lesion hombro"
+      ],
+      "fatiga": 9,
+      "complejidad": 8,
+      "metabolico": true
+    },
+    {
+      "id": "chin_up_asistida",
+      "nombre": "Chin up asistida",
+      "grupoMuscular": [
+        "espalda"
+      ],
+      "musculosSecundarios": [
+        "biceps"
+      ],
+      "equipamiento": [
+        "rack dominadas",
+        "bandas"
+      ],
+      "tipo": "fuerza",
+      "bloque": "principal",
+      "nivel": [
+        "principiante"
+      ],
+      "objetivos": [
+        "fuerza"
+      ],
+      "embarazoSeguro": true,
+      "contraindicaciones": [],
+      "fatiga": 7,
+      "complejidad": 6,
+      "metabolico": false
+    },
+    {
+      "id": "commando_pull_up",
+      "nombre": "Dominadas commando",
+      "grupoMuscular": [
+        "espalda"
+      ],
+      "musculosSecundarios": [
+        "biceps"
+      ],
+      "equipamiento": [
+        "rack dominadas"
+      ],
+      "tipo": "fuerza",
+      "bloque": "principal",
+      "nivel": [
+        "avanzado"
+      ],
+      "objetivos": [
+        "fuerza"
+      ],
+      "embarazoSeguro": false,
+      "contraindicaciones": [
+        "lesion hombro"
+      ],
+      "fatiga": 9,
+      "complejidad": 8,
+      "metabolico": false
+    },
+    {
+      "id": "jalon_polea_prono",
+      "nombre": "Jalón prono polea",
+      "grupoMuscular": [
+        "espalda"
+      ],
+      "musculosSecundarios": [
+        "biceps"
+      ],
+      "equipamiento": [
+        "polea alta"
+      ],
+      "tipo": "fuerza",
+      "bloque": "principal",
+      "nivel": [
+        "principiante"
+      ],
+      "objetivos": [
+        "hipertrofia"
+      ],
+      "embarazoSeguro": true,
+      "contraindicaciones": [],
+      "fatiga": 6,
+      "complejidad": 5,
+      "metabolico": false
+    },
+    {
+      "id": "towel_pull_up",
+      "nombre": "Dominadas con toalla",
+      "grupoMuscular": [
+        "espalda"
+      ],
+      "musculosSecundarios": [
+        "antebrazos"
+      ],
+      "equipamiento": [
+        "rack dominadas"
+      ],
+      "tipo": "fuerza",
+      "bloque": "principal",
+      "nivel": [
+        "avanzado"
+      ],
+      "objetivos": [
+        "fuerza"
+      ],
+      "embarazoSeguro": false,
+      "contraindicaciones": [
+        "lesion hombro"
+      ],
+      "fatiga": 10,
+      "complejidad": 9,
+      "metabolico": false
+    },
+    {
+      "id": "negative_pull_up",
+      "nombre": "Dominadas negativas",
+      "grupoMuscular": [
+        "espalda"
+      ],
+      "musculosSecundarios": [
+        "biceps"
+      ],
+      "equipamiento": [
+        "rack dominadas"
+      ],
+      "tipo": "fuerza",
+      "bloque": "principal",
+      "nivel": [
+        "principiante"
+      ],
+      "objetivos": [
+        "fuerza"
+      ],
+      "embarazoSeguro": true,
+      "contraindicaciones": [],
+      "fatiga": 7,
+      "complejidad": 6,
+      "metabolico": false
+    },
+    {
+      "id": "wide_grip_pulldown",
+      "nombre": "Jalón agarre ancho",
+      "grupoMuscular": [
+        "espalda"
+      ],
+      "musculosSecundarios": [
+        "biceps"
+      ],
+      "equipamiento": [
+        "polea alta"
+      ],
+      "tipo": "fuerza",
+      "bloque": "principal",
+      "nivel": [
+        "intermedio"
+      ],
+      "objetivos": [
+        "hipertrofia"
+      ],
+      "embarazoSeguro": true,
+      "contraindicaciones": [],
+      "fatiga": 6,
+      "complejidad": 5,
+      "metabolico": false
+    },
+    {
+      "id": "sent_bulgara_manc",
+      "nombre": "Sentadilla búlgara mancuernas",
+      "grupoMuscular": [
+        "piernas"
+      ],
+      "musculosSecundarios": [
+        "gluteos"
+      ],
+      "equipamiento": [
+        "mancuernas",
+        "banco plano"
+      ],
+      "tipo": "fuerza",
+      "bloque": "principal",
+      "nivel": [
+        "intermedio"
+      ],
+      "objetivos": [
+        "hipertrofia"
+      ],
+      "embarazoSeguro": true,
+      "contraindicaciones": [
+        "lesion rodilla"
+      ],
+      "fatiga": 7,
+      "complejidad": 6,
+      "metabolico": false
+    },
+    {
+      "id": "step_up_cajon",
+      "nombre": "Step up a cajón",
+      "grupoMuscular": [
+        "piernas"
+      ],
+      "musculosSecundarios": [
+        "gluteos"
+      ],
+      "equipamiento": [
+        "cajón pliométrico",
+        "mancuernas"
+      ],
+      "tipo": "fuerza",
+      "bloque": "principal",
+      "nivel": [
+        "intermedio"
+      ],
+      "objetivos": [
+        "fuerza"
+      ],
+      "embarazoSeguro": true,
+      "contraindicaciones": [
+        "lesion rodilla"
+      ],
+      "fatiga": 7,
+      "complejidad": 6,
+      "metabolico": false
+    },
+    {
+      "id": "lunge_manc",
+      "nombre": "Zancada con mancuernas",
+      "grupoMuscular": [
+        "piernas"
+      ],
+      "musculosSecundarios": [
+        "gluteos"
+      ],
+      "equipamiento": [
+        "mancuernas"
+      ],
+      "tipo": "fuerza",
+      "bloque": "principal",
+      "nivel": [
+        "principiante",
+        "intermedio"
+      ],
+      "objetivos": [
+        "hipertrofia"
+      ],
+      "embarazoSeguro": true,
+      "contraindicaciones": [],
+      "fatiga": 6,
+      "complejidad": 5,
+      "metabolico": false
+    },
+    {
+      "id": "pistol_squat",
+      "nombre": "Pistol squat",
+      "grupoMuscular": [
+        "piernas"
+      ],
+      "musculosSecundarios": [
+        "core"
+      ],
+      "equipamiento": [],
+      "tipo": "fuerza",
+      "bloque": "principal",
+      "nivel": [
+        "avanzado"
+      ],
+      "objetivos": [
+        "fuerza"
+      ],
+      "embarazoSeguro": false,
+      "contraindicaciones": [
+        "lesion rodilla"
+      ],
+      "fatiga": 8,
+      "complejidad": 9,
+      "metabolico": false
+    },
+    {
+      "id": "single_leg_press",
+      "nombre": "Prensa unilateral",
+      "grupoMuscular": [
+        "piernas"
+      ],
+      "musculosSecundarios": [
+        "cuadriceps"
+      ],
+      "equipamiento": [
+        "sillon de cuadriceps"
+      ],
+      "tipo": "fuerza",
+      "bloque": "principal",
+      "nivel": [
+        "principiante"
+      ],
+      "objetivos": [
+        "hipertrofia"
+      ],
+      "embarazoSeguro": true,
+      "contraindicaciones": [
+        "lesion rodilla"
+      ],
+      "fatiga": 6,
+      "complejidad": 5,
+      "metabolico": false
+    },
+    {
+      "id": "rdl_unilateral_manc",
+      "nombre": "Romanian deadlift unilateral",
+      "grupoMuscular": [
+        "piernas"
+      ],
+      "musculosSecundarios": [
+        "gluteos",
+        "core"
+      ],
+      "equipamiento": [
+        "mancuernas"
+      ],
+      "tipo": "fuerza",
+      "bloque": "principal",
+      "nivel": [
+        "intermedio"
+      ],
+      "objetivos": [
+        "estabilidad"
+      ],
+      "embarazoSeguro": true,
+      "contraindicaciones": [],
+      "fatiga": 7,
+      "complejidad": 7,
+      "metabolico": false
+    },
+    {
+      "id": "lunge_inverso",
+      "nombre": "Zancada inversa",
+      "grupoMuscular": [
+        "piernas"
+      ],
+      "musculosSecundarios": [
+        "gluteos"
+      ],
+      "equipamiento": [
+        "mancuernas"
+      ],
+      "tipo": "fuerza",
+      "bloque": "principal",
+      "nivel": [
+        "principiante"
+      ],
+      "objetivos": [
+        "hipertrofia"
+      ],
+      "embarazoSeguro": true,
+      "contraindicaciones": [],
+      "fatiga": 6,
+      "complejidad": 5,
+      "metabolico": false
+    },
+    {
+      "id": "single_leg_glute_bridge",
+      "nombre": "Puente glute unilateral",
+      "grupoMuscular": [
+        "gluteos"
+      ],
+      "musculosSecundarios": [],
+      "equipamiento": [],
+      "tipo": "fuerza",
+      "bloque": "accesorio",
+      "nivel": [
+        "principiante"
+      ],
+      "objetivos": [
+        "hipertrofia"
+      ],
+      "embarazoSeguro": true,
+      "contraindicaciones": [],
+      "fatiga": 5,
+      "complejidad": 4,
+      "metabolico": false
+    },
+    {
+      "id": "cossack_squat",
+      "nombre": "Cossack squat",
+      "grupoMuscular": [
+        "piernas"
+      ],
+      "musculosSecundarios": [
+        "adductores"
+      ],
+      "equipamiento": [],
+      "tipo": "fuerza",
+      "bloque": "accesorio",
+      "nivel": [
+        "intermedio"
+      ],
+      "objetivos": [
+        "movilidad"
+      ],
+      "embarazoSeguro": true,
+      "contraindicaciones": [],
+      "fatiga": 6,
+      "complejidad": 6,
+      "metabolico": false
+    },
+    {
+      "id": "split_squat_manc",
+      "nombre": "Split squat con mancuernas",
+      "grupoMuscular": [
+        "piernas"
+      ],
+      "musculosSecundarios": [
+        "gluteos"
+      ],
+      "equipamiento": [
+        "mancuernas"
+      ],
+      "tipo": "fuerza",
+      "bloque": "principal",
+      "nivel": [
+        "intermedio"
+      ],
+      "objetivos": [
+        "hipertrofia"
+      ],
+      "embarazoSeguro": true,
+      "contraindicaciones": [],
+      "fatiga": 7,
+      "complejidad": 6,
+      "metabolico": false
+    },
+    {
+      "id": "box_step_up_unilateral",
+      "nombre": "Step up unilateral cajón",
+      "grupoMuscular": [
+        "piernas"
+      ],
+      "musculosSecundarios": [
+        "gluteos"
+      ],
+      "equipamiento": [
+        "cajón pliométrico"
+      ],
+      "tipo": "fuerza",
+      "bloque": "principal",
+      "nivel": [
+        "intermedio"
+      ],
+      "objetivos": [
+        "fuerza"
+      ],
+      "embarazoSeguro": true,
+      "contraindicaciones": [
+        "lesion rodilla"
+      ],
+      "fatiga": 7,
+      "complejidad": 6,
+      "metabolico": false
+    },
+    {
+      "id": "single_leg_squat_bench",
+      "nombre": "Sentadilla unilateral banco",
+      "grupoMuscular": [
+        "piernas"
+      ],
+      "musculosSecundarios": [
+        "gluteos"
+      ],
+      "equipamiento": [
+        "banco plano"
+      ],
+      "tipo": "fuerza",
+      "bloque": "accesorio",
+      "nivel": [
+        "intermedio"
+      ],
+      "objetivos": [
+        "estabilidad"
+      ],
+      "embarazoSeguro": true,
+      "contraindicaciones": [],
+      "fatiga": 6,
+      "complejidad": 6,
+      "metabolico": false
+    },
+    {
+      "id": "lunge_lateral",
+      "nombre": "Zancada lateral",
+      "grupoMuscular": [
+        "piernas"
+      ],
+      "musculosSecundarios": [
+        "adductores"
+      ],
+      "equipamiento": [
+        "mancuernas"
+      ],
+      "tipo": "fuerza",
+      "bloque": "accesorio",
+      "nivel": [
+        "principiante"
+      ],
+      "objetivos": [
+        "movilidad"
+      ],
+      "embarazoSeguro": true,
+      "contraindicaciones": [],
+      "fatiga": 5,
+      "complejidad": 5,
+      "metabolico": false
+    },
+    {
+      "id": "single_leg_deadlift_kettle",
+      "nombre": "Deadlift unilateral kettlebell",
+      "grupoMuscular": [
+        "piernas"
+      ],
+      "musculosSecundarios": [
+        "gluteos"
+      ],
+      "equipamiento": [
+        "kettlebell"
+      ],
+      "tipo": "fuerza",
+      "bloque": "accesorio",
+      "nivel": [
+        "intermedio"
+      ],
+      "objetivos": [
+        "estabilidad"
+      ],
+      "embarazoSeguro": true,
+      "contraindicaciones": [],
+      "fatiga": 6,
+      "complejidad": 6,
+      "metabolico": false
+    },
+    {
+      "id": "curtsy_lunge",
+      "nombre": "Curtsy lunge",
+      "grupoMuscular": [
+        "piernas"
+      ],
+      "musculosSecundarios": [
+        "gluteos"
+      ],
+      "equipamiento": [
+        "mancuernas"
+      ],
+      "tipo": "fuerza",
+      "bloque": "accesorio",
+      "nivel": [
+        "intermedio"
+      ],
+      "objetivos": [
+        "hipertrofia"
+      ],
+      "embarazoSeguro": true,
+      "contraindicaciones": [],
+      "fatiga": 6,
+      "complejidad": 6,
+      "metabolico": false
+    },
+    {
+      "id": "single_leg_box_jump",
+      "nombre": "Box jump unilateral",
+      "grupoMuscular": [
+        "piernas"
+      ],
+      "musculosSecundarios": [
+        "gluteos"
+      ],
+      "equipamiento": [
+        "cajón pliométrico"
+      ],
+      "tipo": "potencia",
+      "bloque": "potencia",
+      "nivel": [
+        "avanzado"
+      ],
+      "objetivos": [
+        "potencia"
+      ],
+      "embarazoSeguro": false,
+      "contraindicaciones": [
+        "lesion rodilla"
+      ],
+      "fatiga": 9,
+      "complejidad": 7,
+      "metabolico": true
+    },
+    {
+      "id": "rear_foot_elev_split",
+      "nombre": "Split squat pie trasero elevado",
+      "grupoMuscular": [
+        "piernas"
+      ],
+      "musculosSecundarios": [
+        "gluteos"
+      ],
+      "equipamiento": [
+        "banco plano",
+        "mancuernas"
+      ],
+      "tipo": "fuerza",
+      "bloque": "principal",
+      "nivel": [
+        "intermedio"
+      ],
+      "objetivos": [
+        "hipertrofia"
+      ],
+      "embarazoSeguro": true,
+      "contraindicaciones": [],
+      "fatiga": 7,
+      "complejidad": 6,
+      "metabolico": false
+    },
+    {
+      "id": "single_leg_calf_raise",
+      "nombre": "Elevación talones unilateral",
+      "grupoMuscular": [
+        "piernas"
+      ],
+      "musculosSecundarios": [],
+      "equipamiento": [],
+      "tipo": "aislamiento",
+      "bloque": "accesorio",
+      "nivel": [
+        "principiante"
+      ],
+      "objetivos": [
+        "hipertrofia"
+      ],
+      "embarazoSeguro": true,
+      "contraindicaciones": [],
+      "fatiga": 5,
+      "complejidad": 4,
+      "metabolico": false
+    },
+    {
+      "id": "skater_squat",
+      "nombre": "Skater squat",
+      "grupoMuscular": [
+        "piernas"
+      ],
+      "musculosSecundarios": [
+        "gluteos"
+      ],
+      "equipamiento": [],
+      "tipo": "fuerza",
+      "bloque": "accesorio",
+      "nivel": [
+        "avanzado"
+      ],
+      "objetivos": [
+        "estabilidad"
+      ],
+      "embarazoSeguro": false,
+      "contraindicaciones": [
+        "lesion rodilla"
+      ],
+      "fatiga": 8,
+      "complejidad": 8,
+      "metabolico": false
+    },
+    {
+      "id": "walking_lunge",
+      "nombre": "Zancada caminando",
+      "grupoMuscular": [
+        "piernas"
+      ],
+      "musculosSecundarios": [
+        "gluteos"
+      ],
+      "equipamiento": [
+        "mancuernas"
+      ],
+      "tipo": "fuerza",
+      "bloque": "principal",
+      "nivel": [
+        "intermedio"
+      ],
+      "objetivos": [
+        "hipertrofia"
+      ],
+      "embarazoSeguro": true,
+      "contraindicaciones": [],
+      "fatiga": 7,
+      "complejidad": 6,
+      "metabolico": false
+    },
+    {
+      "id": "plancha",
+      "nombre": "Plancha abdominal",
+      "grupoMuscular": [
+        "core"
+      ],
+      "musculosSecundarios": [],
+      "equipamiento": [],
+      "tipo": "core",
+      "bloque": "accesorio",
+      "nivel": [
+        "principiante",
+        "intermedio",
+        "avanzado"
+      ],
+      "objetivos": [
+        "estabilidad",
+        "salud"
+      ],
+      "embarazoSeguro": true,
+      "contraindicaciones": [],
+      "fatiga": 4,
+      "complejidad": 3,
+      "metabolico": false
+    },
+    {
+      "id": "rueda_abdominal",
+      "nombre": "Rueda abdominal",
+      "grupoMuscular": [
+        "core"
+      ],
+      "musculosSecundarios": [],
+      "equipamiento": [
+        "rueda de abdominales"
+      ],
+      "tipo": "core",
+      "bloque": "accesorio",
+      "nivel": [
+        "intermedio",
+        "avanzado"
+      ],
+      "objetivos": [
+        "fuerza"
+      ],
+      "embarazoSeguro": false,
+      "contraindicaciones": [
+        "lesion lumbar"
+      ],
+      "fatiga": 7,
+      "complejidad": 8,
+      "metabolico": false
+    },
+    {
+      "id": "crunch_ball_fit",
+      "nombre": "Crunch en ball fit",
+      "grupoMuscular": [
+        "core"
+      ],
+      "musculosSecundarios": [],
+      "equipamiento": [
+        "ball fit"
+      ],
+      "tipo": "core",
+      "bloque": "accesorio",
+      "nivel": [
+        "principiante"
+      ],
+      "objetivos": [
+        "hipertrofia"
+      ],
+      "embarazoSeguro": true,
+      "contraindicaciones": [],
+      "fatiga": 5,
+      "complejidad": 4,
+      "metabolico": false
+    },
+    {
+      "id": "leg_raise_colgando",
+      "nombre": "Elevación piernas colgando",
+      "grupoMuscular": [
+        "core"
+      ],
+      "musculosSecundarios": [],
+      "equipamiento": [
+        "rack dominadas"
+      ],
+      "tipo": "core",
+      "bloque": "accesorio",
+      "nivel": [
+        "intermedio"
+      ],
+      "objetivos": [
+        "fuerza"
+      ],
+      "embarazoSeguro": false,
+      "contraindicaciones": [
+        "lesion lumbar"
+      ],
+      "fatiga": 7,
+      "complejidad": 7,
+      "metabolico": false
+    },
+    {
+      "id": "mountain_climbers",
+      "nombre": "Mountain climbers",
+      "grupoMuscular": [
+        "core"
+      ],
+      "musculosSecundarios": [],
+      "equipamiento": [],
+      "tipo": "metabolico",
+      "bloque": "metabolico",
+      "nivel": [
+        "intermedio"
+      ],
+      "objetivos": [
+        "resistencia"
+      ],
+      "embarazoSeguro": false,
+      "contraindicaciones": [
+        "lesion muñeca"
+      ],
+      "fatiga": 8,
+      "complejidad": 5,
+      "metabolico": true
+    },
+    {
+      "id": "plancha_lateral",
+      "nombre": "Plancha lateral",
+      "grupoMuscular": [
+        "core"
+      ],
+      "musculosSecundarios": [],
+      "equipamiento": [],
+      "tipo": "core",
+      "bloque": "accesorio",
+      "nivel": [
+        "principiante"
+      ],
+      "objetivos": [
+        "estabilidad"
+      ],
+      "embarazoSeguro": true,
+      "contraindicaciones": [],
+      "fatiga": 5,
+      "complejidad": 4,
+      "metabolico": false
+    },
+    {
+      "id": "russian_twist",
+      "nombre": "Russian twist",
+      "grupoMuscular": [
+        "core"
+      ],
+      "musculosSecundarios": [],
+      "equipamiento": [
+        "ball fit"
+      ],
+      "tipo": "core",
+      "bloque": "accesorio",
+      "nivel": [
+        "intermedio"
+      ],
+      "objetivos": [
+        "rotacion"
+      ],
+      "embarazoSeguro": true,
+      "contraindicaciones": [],
+      "fatiga": 6,
+      "complejidad": 5,
+      "metabolico": false
+    },
+    {
+      "id": "dead_bug",
+      "nombre": "Dead bug",
+      "grupoMuscular": [
+        "core"
+      ],
+      "musculosSecundarios": [],
+      "equipamiento": [],
+      "tipo": "core",
+      "bloque": "accesorio",
+      "nivel": [
+        "principiante"
+      ],
+      "objetivos": [
+        "estabilidad"
+      ],
+      "embarazoSeguro": true,
+      "contraindicaciones": [],
+      "fatiga": 4,
+      "complejidad": 4,
+      "metabolico": false
+    },
+    {
+      "id": "hollow_hold",
+      "nombre": "Hollow hold",
+      "grupoMuscular": [
+        "core"
+      ],
+      "musculosSecundarios": [],
+      "equipamiento": [],
+      "tipo": "core",
+      "bloque": "accesorio",
+      "nivel": [
+        "intermedio"
+      ],
+      "objetivos": [
+        "estabilidad"
+      ],
+      "embarazoSeguro": false,
+      "contraindicaciones": [],
+      "fatiga": 6,
+      "complejidad": 6,
+      "metabolico": false
+    },
+    {
+      "id": "bicicleta_rusa",
+      "nombre": "Bicicleta abdominal",
+      "grupoMuscular": [
+        "core"
+      ],
+      "musculosSecundarios": [],
+      "equipamiento": [],
+      "tipo": "core",
+      "bloque": "accesorio",
+      "nivel": [
+        "principiante"
+      ],
+      "objetivos": [
+        "hipertrofia"
+      ],
+      "embarazoSeguro": true,
+      "contraindicaciones": [],
+      "fatiga": 5,
+      "complejidad": 4,
+      "metabolico": false
+    },
+    {
+      "id": "plancha_con_hombro_tap",
+      "nombre": "Plancha con toque hombro",
+      "grupoMuscular": [
+        "core"
+      ],
+      "musculosSecundarios": [],
+      "equipamiento": [],
+      "tipo": "core",
+      "bloque": "accesorio",
+      "nivel": [
+        "intermedio"
+      ],
+      "objetivos": [
+        "estabilidad"
+      ],
+      "embarazoSeguro": true,
+      "contraindicaciones": [],
+      "fatiga": 6,
+      "complejidad": 5,
+      "metabolico": false
+    },
+    {
+      "id": "ab_wheel_rollout",
+      "nombre": "Rollout rueda",
+      "grupoMuscular": [
+        "core"
+      ],
+      "musculosSecundarios": [],
+      "equipamiento": [
+        "rueda de abdominales"
+      ],
+      "tipo": "core",
+      "bloque": "accesorio",
+      "nivel": [
+        "avanzado"
+      ],
+      "objetivos": [
+        "fuerza"
+      ],
+      "embarazoSeguro": false,
+      "contraindicaciones": [
+        "lesion lumbar"
+      ],
+      "fatiga": 8,
+      "complejidad": 8,
+      "metabolico": false
+    },
+    {
+      "id": "v_up",
+      "nombre": "V-up",
+      "grupoMuscular": [
+        "core"
+      ],
+      "musculosSecundarios": [],
+      "equipamiento": [],
+      "tipo": "core",
+      "bloque": "accesorio",
+      "nivel": [
+        "intermedio"
+      ],
+      "objetivos": [
+        "fuerza"
+      ],
+      "embarazoSeguro": false,
+      "contraindicaciones": [],
+      "fatiga": 7,
+      "complejidad": 6,
+      "metabolico": false
+    },
+    {
+      "id": "side_bend_manc",
+      "nombre": "Side bend con mancuerna",
+      "grupoMuscular": [
+        "core"
+      ],
+      "musculosSecundarios": [],
+      "equipamiento": [
+        "mancuernas"
+      ],
+      "tipo": "aislamiento",
+      "bloque": "accesorio",
+      "nivel": [
+        "principiante"
+      ],
+      "objetivos": [
+        "hipertrofia"
+      ],
+      "embarazoSeguro": true,
+      "contraindicaciones": [],
+      "fatiga": 5,
+      "complejidad": 4,
+      "metabolico": false
+    },
+    {
+      "id": "windshield_wipers",
+      "nombre": "Windshield wipers",
+      "grupoMuscular": [
+        "core"
+      ],
+      "musculosSecundarios": [],
+      "equipamiento": [
+        "banco plano"
+      ],
+      "tipo": "core",
+      "bloque": "accesorio",
+      "nivel": [
+        "avanzado"
+      ],
+      "objetivos": [
+        "rotacion"
+      ],
+      "embarazoSeguro": false,
+      "contraindicaciones": [
+        "lesion lumbar"
+      ],
+      "fatiga": 7,
+      "complejidad": 7,
+      "metabolico": false
+    },
+    {
+      "id": "bird_dog",
+      "nombre": "Bird dog",
+      "grupoMuscular": [
+        "core"
+      ],
+      "musculosSecundarios": [],
+      "equipamiento": [],
+      "tipo": "core",
+      "bloque": "accesorio",
+      "nivel": [
+        "principiante"
+      ],
+      "objetivos": [
+        "estabilidad"
+      ],
+      "embarazoSeguro": true,
+      "contraindicaciones": [],
+      "fatiga": 4,
+      "complejidad": 4,
+      "metabolico": false
+    },
+    {
+      "id": "plancha_con_elev_pierna",
+      "nombre": "Plancha con elevación pierna",
+      "grupoMuscular": [
+        "core"
+      ],
+      "musculosSecundarios": [],
+      "equipamiento": [],
+      "tipo": "core",
+      "bloque": "accesorio",
+      "nivel": [
+        "intermedio"
+      ],
+      "objetivos": [
+        "estabilidad"
+      ],
+      "embarazoSeguro": true,
+      "contraindicaciones": [],
+      "fatiga": 6,
+      "complejidad": 6,
+      "metabolico": false
+    },
+    {
+      "id": "hanging_knee_raise",
+      "nombre": "Elevación rodillas colgando",
+      "grupoMuscular": [
+        "core"
+      ],
+      "musculosSecundarios": [],
+      "equipamiento": [
+        "rack dominadas"
+      ],
+      "tipo": "core",
+      "bloque": "accesorio",
+      "nivel": [
+        "intermedio"
+      ],
+      "objetivos": [
+        "fuerza"
+      ],
+      "embarazoSeguro": false,
+      "contraindicaciones": [],
+      "fatiga": 7,
+      "complejidad": 6,
+      "metabolico": false
+    },
+    {
+      "id": "sit_up_polea",
+      "nombre": "Sit up con polea alta",
+      "grupoMuscular": [
+        "core"
+      ],
+      "musculosSecundarios": [],
+      "equipamiento": [
+        "polea alta"
+      ],
+      "tipo": "core",
+      "bloque": "accesorio",
+      "nivel": [
+        "intermedio"
+      ],
+      "objetivos": [
+        "hipertrofia"
+      ],
+      "embarazoSeguro": true,
+      "contraindicaciones": [],
+      "fatiga": 6,
+      "complejidad": 5,
+      "metabolico": false
+    },
+    {
+      "id": "plancha_con_rotacion",
+      "nombre": "Plancha con rotación",
+      "grupoMuscular": [
+        "core"
+      ],
+      "musculosSecundarios": [],
+      "equipamiento": [],
+      "tipo": "core",
+      "bloque": "accesorio",
+      "nivel": [
+        "intermedio"
+      ],
+      "objetivos": [
+        "rotacion"
+      ],
+      "embarazoSeguro": true,
+      "contraindicaciones": [],
+      "fatiga": 6,
+      "complejidad": 6,
+      "metabolico": false
+    },
+    {
+      "id": "flutter_kicks",
+      "nombre": "Flutter kicks",
+      "grupoMuscular": [
+        "core"
+      ],
+      "musculosSecundarios": [],
+      "equipamiento": [],
+      "tipo": "core",
+      "bloque": "accesorio",
+      "nivel": [
+        "principiante"
+      ],
+      "objetivos": [
+        "resistencia"
+      ],
+      "embarazoSeguro": true,
+      "contraindicaciones": [],
+      "fatiga": 5,
+      "complejidad": 4,
+      "metabolico": false
+    },
+    {
+      "id": "reverse_crunch",
+      "nombre": "Crunch inverso",
+      "grupoMuscular": [
+        "core"
+      ],
+      "musculosSecundarios": [],
+      "equipamiento": [],
+      "tipo": "core",
+      "bloque": "accesorio",
+      "nivel": [
+        "principiante"
+      ],
+      "objetivos": [
+        "hipertrofia"
+      ],
+      "embarazoSeguro": true,
+      "contraindicaciones": [],
+      "fatiga": 5,
+      "complejidad": 4,
+      "metabolico": false
+    },
+    {
+      "id": "plancha_ball_fit",
+      "nombre": "Plancha en ball fit",
+      "grupoMuscular": [
+        "core"
+      ],
+      "musculosSecundarios": [],
+      "equipamiento": [
+        "ball fit"
+      ],
+      "tipo": "core",
+      "bloque": "accesorio",
+      "nivel": [
+        "intermedio"
+      ],
+      "objetivos": [
+        "estabilidad"
+      ],
+      "embarazoSeguro": true,
+      "contraindicaciones": [],
+      "fatiga": 6,
+      "complejidad": 6,
+      "metabolico": false
+    },
+    {
+      "id": "dragon_flag",
+      "nombre": "Dragon flag",
+      "grupoMuscular": [
+        "core"
+      ],
+      "musculosSecundarios": [],
+      "equipamiento": [
+        "banco plano"
+      ],
+      "tipo": "core",
+      "bloque": "accesorio",
+      "nivel": [
+        "avanzado"
+      ],
+      "objetivos": [
+        "fuerza"
+      ],
+      "embarazoSeguro": false,
+      "contraindicaciones": [
+        "lesion lumbar"
+      ],
+      "fatiga": 10,
+      "complejidad": 10,
+      "metabolico": false
+    },
+    {
+      "id": "side_plank_hip_lift",
+      "nombre": "Plancha lateral con elev cadera",
+      "grupoMuscular": [
+        "core"
+      ],
+      "musculosSecundarios": [],
+      "equipamiento": [],
+      "tipo": "core",
+      "bloque": "accesorio",
+      "nivel": [
+        "intermedio"
+      ],
+      "objetivos": [
+        "estabilidad"
+      ],
+      "embarazoSeguro": true,
+      "contraindicaciones": [],
+      "fatiga": 6,
+      "complejidad": 6,
+      "metabolico": false
+    },
+    {
+      "id": "ab_rollout_rodilla",
+      "nombre": "Rollout de rodillas",
+      "grupoMuscular": [
+        "core"
+      ],
+      "musculosSecundarios": [],
+      "equipamiento": [
+        "rueda de abdominales"
+      ],
+      "tipo": "core",
+      "bloque": "accesorio",
+      "nivel": [
+        "principiante"
+      ],
+      "objetivos": [
+        "fuerza"
+      ],
+      "embarazoSeguro": true,
+      "contraindicaciones": [],
+      "fatiga": 6,
+      "complejidad": 6,
+      "metabolico": false
+    },
+    {
+      "id": "l_sit_hold",
+      "nombre": "L-sit hold",
+      "grupoMuscular": [
+        "core"
+      ],
+      "musculosSecundarios": [],
+      "equipamiento": [
+        "rack dominadas"
+      ],
+      "tipo": "core",
+      "bloque": "accesorio",
+      "nivel": [
+        "avanzado"
+      ],
+      "objetivos": [
+        "fuerza"
+      ],
+      "embarazoSeguro": false,
+      "contraindicaciones": [],
+      "fatiga": 9,
+      "complejidad": 9,
+      "metabolico": false
+    },
+    {
+      "id": "toe_to_bar",
+      "nombre": "Toe to bar",
+      "grupoMuscular": [
+        "core"
+      ],
+      "musculosSecundarios": [],
+      "equipamiento": [
+        "rack dominadas"
+      ],
+      "tipo": "core",
+      "bloque": "accesorio",
+      "nivel": [
+        "avanzado"
+      ],
+      "objetivos": [
+        "fuerza"
+      ],
+      "embarazoSeguro": false,
+      "contraindicaciones": [],
+      "fatiga": 8,
+      "complejidad": 8,
+      "metabolico": false
+    },
+    {
+      "id": "plancha_con_peso",
+      "nombre": "Plancha con peso",
+      "grupoMuscular": [
+        "core"
+      ],
+      "musculosSecundarios": [],
+      "equipamiento": [
+        "mancuernas"
+      ],
+      "tipo": "core",
+      "bloque": "accesorio",
+      "nivel": [
+        "intermedio"
+      ],
+      "objetivos": [
+        "fuerza"
+      ],
+      "embarazoSeguro": false,
+      "contraindicaciones": [],
+      "fatiga": 7,
+      "complejidad": 6,
+      "metabolico": false
+    },
+    {
+      "id": "bear_crawl",
+      "nombre": "Bear crawl",
+      "grupoMuscular": [
+        "core"
+      ],
+      "musculosSecundarios": [],
+      "equipamiento": [],
+      "tipo": "metabolico",
+      "bloque": "metabolico",
+      "nivel": [
+        "intermedio"
+      ],
+      "objetivos": [
+        "resistencia"
+      ],
+      "embarazoSeguro": false,
+      "contraindicaciones": [],
+      "fatiga": 7,
+      "complejidad": 5,
+      "metabolico": true
+    },
+    {
+      "id": "superman_hold",
+      "nombre": "Superman hold",
+      "grupoMuscular": [
+        "core"
+      ],
+      "musculosSecundarios": [
+        "espalda baja"
+      ],
+      "equipamiento": [],
+      "tipo": "core",
+      "bloque": "accesorio",
+      "nivel": [
+        "principiante"
+      ],
+      "objetivos": [
+        "estabilidad"
+      ],
+      "embarazoSeguro": true,
+      "contraindicaciones": [],
+      "fatiga": 5,
+      "complejidad": 4,
+      "metabolico": false
+    },
+    {
+      "id": "burpees",
+      "nombre": "Burpees",
+      "grupoMuscular": [
+        "fullbody"
+      ],
+      "musculosSecundarios": [
+        "core"
+      ],
+      "equipamiento": [],
+      "tipo": "metabolico",
+      "bloque": "metabolico",
+      "nivel": [
+        "intermedio",
+        "avanzado"
+      ],
+      "objetivos": [
+        "resistencia",
+        "definicion"
+      ],
+      "embarazoSeguro": false,
+      "contraindicaciones": [
+        "lesion rodilla"
+      ],
+      "fatiga": 10,
+      "complejidad": 7,
+      "metabolico": true
+    },
+    {
+      "id": "kettle_swing",
+      "nombre": "Kettlebell swing",
+      "grupoMuscular": [
+        "gluteos"
+      ],
+      "musculosSecundarios": [
+        "core",
+        "espalda"
+      ],
+      "equipamiento": [
+        "kettlebell"
+      ],
+      "tipo": "metabolico",
+      "bloque": "metabolico",
+      "nivel": [
+        "intermedio",
+        "avanzado"
+      ],
+      "objetivos": [
+        "resistencia",
+        "definicion"
+      ],
+      "embarazoSeguro": false,
+      "contraindicaciones": [
+        "lesion lumbar"
+      ],
+      "fatiga": 8,
+      "complejidad": 6,
+      "metabolico": true
+    },
+    {
+      "id": "thruster_manc",
+      "nombre": "Thruster con mancuernas",
+      "grupoMuscular": [
+        "fullbody"
+      ],
+      "musculosSecundarios": [
+        "hombros"
+      ],
+      "equipamiento": [
+        "mancuernas"
+      ],
+      "tipo": "metabolico",
+      "bloque": "metabolico",
+      "nivel": [
+        "intermedio"
+      ],
+      "objetivos": [
+        "resistencia"
+      ],
+      "embarazoSeguro": false,
+      "contraindicaciones": [
+        "lesion hombro"
+      ],
+      "fatiga": 9,
+      "complejidad": 7,
+      "metabolico": true
+    },
+    {
+      "id": "mountain_climbers",
+      "nombre": "Mountain climbers",
+      "grupoMuscular": [
+        "core"
+      ],
+      "musculosSecundarios": [
+        "fullbody"
+      ],
+      "equipamiento": [],
+      "tipo": "metabolico",
+      "bloque": "metabolico",
+      "nivel": [
+        "intermedio"
+      ],
+      "objetivos": [
+        "resistencia"
+      ],
+      "embarazoSeguro": false,
+      "contraindicaciones": [],
+      "fatiga": 8,
+      "complejidad": 5,
+      "metabolico": true
+    },
+    {
+      "id": "box_jump",
+      "nombre": "Box jump",
+      "grupoMuscular": [
+        "piernas"
+      ],
+      "musculosSecundarios": [
+        "gluteos"
+      ],
+      "equipamiento": [
+        "cajón pliométrico"
+      ],
+      "tipo": "potencia",
+      "bloque": "metabolico",
+      "nivel": [
+        "intermedio",
+        "avanzado"
+      ],
+      "objetivos": [
+        "potencia"
+      ],
+      "embarazoSeguro": false,
+      "contraindicaciones": [
+        "lesion rodilla"
+      ],
+      "fatiga": 9,
+      "complejidad": 6,
+      "metabolico": true
+    },
+    {
+      "id": "jump_squat",
+      "nombre": "Jump squat",
+      "grupoMuscular": [
+        "piernas"
+      ],
+      "musculosSecundarios": [
+        "gluteos"
+      ],
+      "equipamiento": [],
+      "tipo": "potencia",
+      "bloque": "metabolico",
+      "nivel": [
+        "intermedio"
+      ],
+      "objetivos": [
+        "potencia"
+      ],
+      "embarazoSeguro": false,
+      "contraindicaciones": [
+        "lesion rodilla"
+      ],
+      "fatiga": 9,
+      "complejidad": 6,
+      "metabolico": true
+    },
+    {
+      "id": "man_makers",
+      "nombre": "Man makers",
+      "grupoMuscular": [
+        "fullbody"
+      ],
+      "musculosSecundarios": [
+        "hombros"
+      ],
+      "equipamiento": [
+        "mancuernas"
+      ],
+      "tipo": "metabolico",
+      "bloque": "metabolico",
+      "nivel": [
+        "avanzado"
+      ],
+      "objetivos": [
+        "resistencia"
+      ],
+      "embarazoSeguro": false,
+      "contraindicaciones": [
+        "lesion hombro"
+      ],
+      "fatiga": 10,
+      "complejidad": 8,
+      "metabolico": true
+    },
+    {
+      "id": "high_knees",
+      "nombre": "High knees",
+      "grupoMuscular": [
+        "piernas"
+      ],
+      "musculosSecundarios": [
+        "core"
+      ],
+      "equipamiento": [],
+      "tipo": "metabolico",
+      "bloque": "metabolico",
+      "nivel": [
+        "principiante"
+      ],
+      "objetivos": [
+        "resistencia"
+      ],
+      "embarazoSeguro": false,
+      "contraindicaciones": [],
+      "fatiga": 7,
+      "complejidad": 4,
+      "metabolico": true
+    },
+    {
+      "id": "burpee_pull_up",
+      "nombre": "Burpee + pull up",
+      "grupoMuscular": [
+        "fullbody"
+      ],
+      "musculosSecundarios": [
+        "espalda"
+      ],
+      "equipamiento": [
+        "rack dominadas"
+      ],
+      "tipo": "metabolico",
+      "bloque": "metabolico",
+      "nivel": [
+        "avanzado"
+      ],
+      "objetivos": [
+        "resistencia"
+      ],
+      "embarazoSeguro": false,
+      "contraindicaciones": [
+        "lesion hombro"
+      ],
+      "fatiga": 10,
+      "complejidad": 8,
+      "metabolico": true
+    },
+    {
+      "id": "kettle_thrust",
+      "nombre": "Kettlebell thruster",
+      "grupoMuscular": [
+        "fullbody"
+      ],
+      "musculosSecundarios": [
+        "hombros"
+      ],
+      "equipamiento": [
+        "kettlebell"
+      ],
+      "tipo": "metabolico",
+      "bloque": "metabolico",
+      "nivel": [
+        "intermedio"
+      ],
+      "objetivos": [
+        "resistencia"
+      ],
+      "embarazoSeguro": false,
+      "contraindicaciones": [],
+      "fatiga": 9,
+      "complejidad": 7,
+      "metabolico": true
+    },
+    {
+      "id": "jump_lunge",
+      "nombre": "Jump lunge",
+      "grupoMuscular": [
+        "piernas"
+      ],
+      "musculosSecundarios": [
+        "gluteos"
+      ],
+      "equipamiento": [],
+      "tipo": "metabolico",
+      "bloque": "metabolico",
+      "nivel": [
+        "intermedio"
+      ],
+      "objetivos": [
+        "potencia"
+      ],
+      "embarazoSeguro": false,
+      "contraindicaciones": [
+        "lesion rodilla"
+      ],
+      "fatiga": 8,
+      "complejidad": 6,
+      "metabolico": true
+    },
+    {
+      "id": "battle_rope",
+      "nombre": "Battle rope (simulado bandas)",
+      "grupoMuscular": [
+        "fullbody"
+      ],
+      "musculosSecundarios": [
+        "hombros"
+      ],
+      "equipamiento": [
+        "bandas"
+      ],
+      "tipo": "metabolico",
+      "bloque": "metabolico",
+      "nivel": [
+        "intermedio"
+      ],
+      "objetivos": [
+        "resistencia"
+      ],
+      "embarazoSeguro": false,
+      "contraindicaciones": [],
+      "fatiga": 8,
+      "complejidad": 5,
+      "metabolico": true
+    },
+    {
+      "id": "bear_crawl",
+      "nombre": "Bear crawl",
+      "grupoMuscular": [
+        "fullbody"
+      ],
+      "musculosSecundarios": [
+        "core"
+      ],
+      "equipamiento": [],
+      "tipo": "metabolico",
+      "bloque": "metabolico",
+      "nivel": [
+        "intermedio"
+      ],
+      "objetivos": [
+        "resistencia"
+      ],
+      "embarazoSeguro": false,
+      "contraindicaciones": [],
+      "fatiga": 7,
+      "complejidad": 5,
+      "metabolico": true
+    },
+    {
+      "id": "sprint_in_place",
+      "nombre": "Sprint en el lugar",
+      "grupoMuscular": [
+        "piernas"
+      ],
+      "musculosSecundarios": [
+        "core"
+      ],
+      "equipamiento": [],
+      "tipo": "metabolico",
+      "bloque": "metabolico",
+      "nivel": [
+        "principiante"
+      ],
+      "objetivos": [
+        "resistencia"
+      ],
+      "embarazoSeguro": false,
+      "contraindicaciones": [],
+      "fatiga": 7,
+      "complejidad": 4,
+      "metabolico": true
+    },
+    {
+      "id": "turkish_get_up",
+      "nombre": "Turkish get up",
+      "grupoMuscular": [
+        "fullbody"
+      ],
+      "musculosSecundarios": [
+        "core"
+      ],
+      "equipamiento": [
+        "kettlebell"
+      ],
+      "tipo": "metabolico",
+      "bloque": "metabolico",
+      "nivel": [
+        "avanzado"
+      ],
+      "objetivos": [
+        "estabilidad"
+      ],
+      "embarazoSeguro": false,
+      "contraindicaciones": [
+        "lesion hombro"
+      ],
+      "fatiga": 9,
+      "complejidad": 9,
+      "metabolico": true
+    },
+    {
+      "id": "sprawl",
+      "nombre": "Sprawl",
+      "grupoMuscular": [
+        "fullbody"
+      ],
+      "musculosSecundarios": [
+        "core"
+      ],
+      "equipamiento": [],
+      "tipo": "metabolico",
+      "bloque": "metabolico",
+      "nivel": [
+        "intermedio"
+      ],
+      "objetivos": [
+        "resistencia"
+      ],
+      "embarazoSeguro": false,
+      "contraindicaciones": [
+        "lesion rodilla"
+      ],
+      "fatiga": 8,
+      "complejidad": 6,
+      "metabolico": true
+    },
+    {
+      "id": "jumprope_simulado",
+      "nombre": "Saltos cuerda simulados",
+      "grupoMuscular": [
+        "piernas"
+      ],
+      "musculosSecundarios": [
+        "core"
+      ],
+      "equipamiento": [],
+      "tipo": "metabolico",
+      "bloque": "metabolico",
+      "nivel": [
+        "principiante"
+      ],
+      "objetivos": [
+        "resistencia"
+      ],
+      "embarazoSeguro": false,
+      "contraindicaciones": [],
+      "fatiga": 7,
+      "complejidad": 4,
+      "metabolico": true
+    },
+    {
+      "id": "clean_and_press_manc",
+      "nombre": "Clean and press mancuernas",
+      "grupoMuscular": [
+        "fullbody"
+      ],
+      "musculosSecundarios": [
+        "hombros"
+      ],
+      "equipamiento": [
+        "mancuernas"
+      ],
+      "tipo": "metabolico",
+      "bloque": "metabolico",
+      "nivel": [
+        "intermedio"
+      ],
+      "objetivos": [
+        "potencia"
+      ],
+      "embarazoSeguro": false,
+      "contraindicaciones": [
+        "lesion hombro"
+      ],
+      "fatiga": 9,
+      "complejidad": 8,
+      "metabolico": true
+    },
+    {
+      "id": "devil_press",
+      "nombre": "Devil press",
+      "grupoMuscular": [
+        "fullbody"
+      ],
+      "musculosSecundarios": [
+        "hombros"
+      ],
+      "equipamiento": [
+        "mancuernas"
+      ],
+      "tipo": "metabolico",
+      "bloque": "metabolico",
+      "nivel": [
+        "avanzado"
+      ],
+      "objetivos": [
+        "resistencia"
+      ],
+      "embarazoSeguro": false,
+      "contraindicaciones": [
+        "lesion hombro"
+      ],
+      "fatiga": 10,
+      "complejidad": 8,
+      "metabolico": true
+    },
+    {
+      "id": "burpee_box_jump",
+      "nombre": "Burpee + box jump",
+      "grupoMuscular": [
+        "fullbody"
+      ],
+      "musculosSecundarios": [
+        "piernas"
+      ],
+      "equipamiento": [
+        "cajón pliométrico"
+      ],
+      "tipo": "metabolico",
+      "bloque": "metabolico",
+      "nivel": [
+        "avanzado"
+      ],
+      "objetivos": [
+        "resistencia"
+      ],
+      "embarazoSeguro": false,
+      "contraindicaciones": [
+        "lesion rodilla"
+      ],
+      "fatiga": 10,
+      "complejidad": 8,
+      "metabolico": true
+    },
+    {
+      "id": "kettle_snatch",
+      "nombre": "Kettlebell snatch",
+      "grupoMuscular": [
+        "fullbody"
+      ],
+      "musculosSecundarios": [
+        "hombros"
+      ],
+      "equipamiento": [
+        "kettlebell"
+      ],
+      "tipo": "potencia",
+      "bloque": "metabolico",
+      "nivel": [
+        "avanzado"
+      ],
+      "objetivos": [
+        "potencia"
+      ],
+      "embarazoSeguro": false,
+      "contraindicaciones": [
+        "lesion hombro"
+      ],
+      "fatiga": 9,
+      "complejidad": 8,
+      "metabolico": true
+    },
+    {
+      "id": "skipping_high_knees",
+      "nombre": "High knees skipping",
+      "grupoMuscular": [
+        "piernas"
+      ],
+      "musculosSecundarios": [],
+      "equipamiento": [],
+      "tipo": "metabolico",
+      "bloque": "metabolico",
+      "nivel": [
+        "principiante"
+      ],
+      "objetivos": [
+        "resistencia"
+      ],
+      "embarazoSeguro": false,
+      "contraindicaciones": [],
+      "fatiga": 7,
+      "complejidad": 4,
+      "metabolico": true
+    },
+    {
+      "id": "sandbag_clean_sim",
+      "nombre": "Clean simulado mancuernas",
+      "grupoMuscular": [
+        "fullbody"
+      ],
+      "musculosSecundarios": [
+        "core"
+      ],
+      "equipamiento": [
+        "mancuernas"
+      ],
+      "tipo": "metabolico",
+      "bloque": "metabolico",
+      "nivel": [
+        "intermedio"
+      ],
+      "objetivos": [
+        "resistencia"
+      ],
+      "embarazoSeguro": false,
+      "contraindicaciones": [],
+      "fatiga": 8,
+      "complejidad": 7,
+      "metabolico": true
+    },
+    {
+      "id": "air_dyne_sim",
+      "nombre": "Air bike simulado (burpee + mountain)",
+      "grupoMuscular": [
+        "fullbody"
+      ],
+      "musculosSecundarios": [],
+      "equipamiento": [],
+      "tipo": "metabolico",
+      "bloque": "metabolico",
+      "nivel": [
+        "intermedio"
+      ],
+      "objetivos": [
+        "resistencia"
+      ],
+      "embarazoSeguro": false,
+      "contraindicaciones": [],
+      "fatiga": 9,
+      "complejidad": 6,
+      "metabolico": true
+    },
+    {
+      "id": "rowing_simulado",
+      "nombre": "Remo simulado (burpee + row)",
+      "grupoMuscular": [
+        "fullbody"
+      ],
+      "musculosSecundarios": [],
+      "equipamiento": [
+        "mancuernas"
+      ],
+      "tipo": "metabolico",
+      "bloque": "metabolico",
+      "nivel": [
+        "intermedio"
+      ],
+      "objetivos": [
+        "resistencia"
+      ],
+      "embarazoSeguro": false,
+      "contraindicaciones": [],
+      "fatiga": 8,
+      "complejidad": 6,
+      "metabolico": true
+    },
+    {
+      "id": "box_jump",
+      "nombre": "Box jump",
+      "grupoMuscular": [
+        "piernas"
+      ],
+      "musculosSecundarios": [
+        "gluteos"
+      ],
+      "equipamiento": [
+        "cajón pliométrico"
+      ],
+      "tipo": "potencia",
+      "bloque": "potencia",
+      "nivel": [
+        "intermedio",
+        "avanzado"
+      ],
+      "objetivos": [
+        "potencia"
+      ],
+      "embarazoSeguro": false,
+      "contraindicaciones": [
+        "lesion rodilla"
+      ],
+      "fatiga": 9,
+      "complejidad": 6,
+      "metabolico": true
+    },
+    {
+      "id": "power_clean_barra",
+      "nombre": "Power clean con barra",
+      "grupoMuscular": [
+        "fullbody"
+      ],
+      "musculosSecundarios": [
+        "piernas"
+      ],
+      "equipamiento": [
+        "barra olimpica"
+      ],
+      "tipo": "potencia",
+      "bloque": "potencia",
+      "nivel": [
+        "avanzado"
+      ],
+      "objetivos": [
+        "potencia"
+      ],
+      "embarazoSeguro": false,
+      "contraindicaciones": [
+        "lesion muñeca"
+      ],
+      "fatiga": 10,
+      "complejidad": 9,
+      "metabolico": true
+    },
+    {
+      "id": "push_press_barra",
+      "nombre": "Push press con barra",
+      "grupoMuscular": [
+        "hombros"
+      ],
+      "musculosSecundarios": [
+        "piernas"
+      ],
+      "equipamiento": [
+        "barra olimpica"
+      ],
+      "tipo": "potencia",
+      "bloque": "potencia",
+      "nivel": [
+        "intermedio",
+        "avanzado"
+      ],
+      "objetivos": [
+        "potencia"
+      ],
+      "embarazoSeguro": false,
+      "contraindicaciones": [
+        "lesion hombro"
+      ],
+      "fatiga": 9,
+      "complejidad": 8,
+      "metabolico": true
+    },
+    {
+      "id": "kettle_snatch",
+      "nombre": "Kettlebell snatch",
+      "grupoMuscular": [
+        "fullbody"
+      ],
+      "musculosSecundarios": [
+        "hombros"
+      ],
+      "equipamiento": [
+        "kettlebell"
+      ],
+      "tipo": "potencia",
+      "bloque": "potencia",
+      "nivel": [
+        "avanzado"
+      ],
+      "objetivos": [
+        "potencia"
+      ],
+      "embarazoSeguro": false,
+      "contraindicaciones": [
+        "lesion hombro"
+      ],
+      "fatiga": 9,
+      "complejidad": 8,
+      "metabolico": true
+    },
+    {
+      "id": "jump_squat",
+      "nombre": "Jump squat",
+      "grupoMuscular": [
+        "piernas"
+      ],
+      "musculosSecundarios": [
+        "gluteos"
+      ],
+      "equipamiento": [],
+      "tipo": "potencia",
+      "bloque": "potencia",
+      "nivel": [
+        "intermedio"
+      ],
+      "objetivos": [
+        "potencia"
+      ],
+      "embarazoSeguro": false,
+      "contraindicaciones": [
+        "lesion rodilla"
+      ],
+      "fatiga": 9,
+      "complejidad": 6,
+      "metabolico": true
+    },
+    {
+      "id": "med_ball_slam",
+      "nombre": "Medicine ball slam (sim ball fit)",
+      "grupoMuscular": [
+        "fullbody"
+      ],
+      "musculosSecundarios": [
+        "core"
+      ],
+      "equipamiento": [
+        "ball fit"
+      ],
+      "tipo": "potencia",
+      "bloque": "potencia",
+      "nivel": [
+        "intermedio"
+      ],
+      "objetivos": [
+        "potencia"
+      ],
+      "embarazoSeguro": false,
+      "contraindicaciones": [],
+      "fatiga": 8,
+      "complejidad": 6,
+      "metabolico": true
+    },
+    {
+      "id": "plyo_push_up",
+      "nombre": "Flexiones pliométricas",
+      "grupoMuscular": [
+        "pecho"
+      ],
+      "musculosSecundarios": [
+        "triceps"
+      ],
+      "equipamiento": [],
+      "tipo": "potencia",
+      "bloque": "potencia",
+      "nivel": [
+        "avanzado"
+      ],
+      "objetivos": [
+        "potencia"
+      ],
+      "embarazoSeguro": false,
+      "contraindicaciones": [
+        "lesion muñeca"
+      ],
+      "fatiga": 8,
+      "complejidad": 7,
+      "metabolico": true
+    },
+    {
+      "id": "broad_jump",
+      "nombre": "Salto largo",
+      "grupoMuscular": [
+        "piernas"
+      ],
+      "musculosSecundarios": [
+        "gluteos"
+      ],
+      "equipamiento": [],
+      "tipo": "potencia",
+      "bloque": "potencia",
+      "nivel": [
+        "intermedio"
+      ],
+      "objetivos": [
+        "potencia"
+      ],
+      "embarazoSeguro": false,
+      "contraindicaciones": [
+        "lesion rodilla"
+      ],
+      "fatiga": 8,
+      "complejidad": 5,
+      "metabolico": true
+    },
+    {
+      "id": "hang_clean",
+      "nombre": "Hang clean",
+      "grupoMuscular": [
+        "fullbody"
+      ],
+      "musculosSecundarios": [
+        "piernas"
+      ],
+      "equipamiento": [
+        "barra olimpica"
+      ],
+      "tipo": "potencia",
+      "bloque": "potencia",
+      "nivel": [
+        "avanzado"
+      ],
+      "objetivos": [
+        "potencia"
+      ],
+      "embarazoSeguro": false,
+      "contraindicaciones": [
+        "lesion muñeca"
+      ],
+      "fatiga": 10,
+      "complejidad": 9,
+      "metabolico": true
+    },
+    {
+      "id": "medicine_ball_throw",
+      "nombre": "Lanzamiento balón pared",
+      "grupoMuscular": [
+        "fullbody"
+      ],
+      "musculosSecundarios": [
+        "core"
+      ],
+      "equipamiento": [
+        "ball fit"
+      ],
+      "tipo": "potencia",
+      "bloque": "potencia",
+      "nivel": [
+        "intermedio"
+      ],
+      "objetivos": [
+        "potencia"
+      ],
+      "embarazoSeguro": false,
+      "contraindicaciones": [],
+      "fatiga": 8,
+      "complejidad": 6,
+      "metabolico": true
+    },
+    {
+      "id": "depth_jump",
+      "nombre": "Depth jump",
+      "grupoMuscular": [
+        "piernas"
+      ],
+      "musculosSecundarios": [
+        "gluteos"
+      ],
+      "equipamiento": [
+        "cajón pliométrico"
+      ],
+      "tipo": "potencia",
+      "bloque": "potencia",
+      "nivel": [
+        "avanzado"
+      ],
+      "objetivos": [
+        "potencia"
+      ],
+      "embarazoSeguro": false,
+      "contraindicaciones": [
+        "lesion rodilla"
+      ],
+      "fatiga": 9,
+      "complejidad": 7,
+      "metabolico": true
+    },
+    {
+      "id": "power_jerk",
+      "nombre": "Power jerk",
+      "grupoMuscular": [
+        "fullbody"
+      ],
+      "musculosSecundarios": [
+        "hombros"
+      ],
+      "equipamiento": [
+        "barra olimpica"
+      ],
+      "tipo": "potencia",
+      "bloque": "potencia",
+      "nivel": [
+        "avanzado"
+      ],
+      "objetivos": [
+        "potencia"
+      ],
+      "embarazoSeguro": false,
+      "contraindicaciones": [
+        "lesion hombro"
+      ],
+      "fatiga": 9,
+      "complejidad": 8,
+      "metabolico": true
+    },
+    {
+      "id": "tuck_jump",
+      "nombre": "Tuck jump",
+      "grupoMuscular": [
+        "piernas"
+      ],
+      "musculosSecundarios": [
+        "core"
+      ],
+      "equipamiento": [],
+      "tipo": "potencia",
+      "bloque": "potencia",
+      "nivel": [
+        "intermedio"
+      ],
+      "objetivos": [
+        "potencia"
+      ],
+      "embarazoSeguro": false,
+      "contraindicaciones": [
+        "lesion rodilla"
+      ],
+      "fatiga": 8,
+      "complejidad": 6,
+      "metabolico": true
+    },
+    {
+      "id": "clap_push_up",
+      "nombre": "Flexiones con aplauso",
+      "grupoMuscular": [
+        "pecho"
+      ],
+      "musculosSecundarios": [
+        "triceps"
+      ],
+      "equipamiento": [],
+      "tipo": "potencia",
+      "bloque": "potencia",
+      "nivel": [
+        "avanzado"
+      ],
+      "objetivos": [
+        "potencia"
+      ],
+      "embarazoSeguro": false,
+      "contraindicaciones": [
+        "lesion muñeca"
+      ],
+      "fatiga": 8,
+      "complejidad": 7,
+      "metabolico": true
+    },
+    {
+      "id": "single_leg_box_jump",
+      "nombre": "Box jump unilateral",
+      "grupoMuscular": [
+        "piernas"
+      ],
+      "musculosSecundarios": [
+        "gluteos"
+      ],
+      "equipamiento": [
+        "cajón pliométrico"
+      ],
+      "tipo": "potencia",
+      "bloque": "potencia",
+      "nivel": [
+        "avanzado"
+      ],
+      "objetivos": [
+        "potencia"
+      ],
+      "embarazoSeguro": false,
+      "contraindicaciones": [
+        "lesion rodilla"
+      ],
+      "fatiga": 9,
+      "complejidad": 8,
+      "metabolico": true
+    },
+    {
+      "id": "kettle_clean",
+      "nombre": "Kettlebell clean",
+      "grupoMuscular": [
+        "fullbody"
+      ],
+      "musculosSecundarios": [
+        "hombros"
+      ],
+      "equipamiento": [
+        "kettlebell"
+      ],
+      "tipo": "potencia",
+      "bloque": "potencia",
+      "nivel": [
+        "intermedio"
+      ],
+      "objetivos": [
+        "potencia"
+      ],
+      "embarazoSeguro": false,
+      "contraindicaciones": [],
+      "fatiga": 8,
+      "complejidad": 7,
+      "metabolico": true
+    },
+    {
+      "id": "lateral_bound",
+      "nombre": "Lateral bound",
+      "grupoMuscular": [
+        "piernas"
+      ],
+      "musculosSecundarios": [
+        "gluteos"
+      ],
+      "equipamiento": [],
+      "tipo": "potencia",
+      "bloque": "potencia",
+      "nivel": [
+        "intermedio"
+      ],
+      "objetivos": [
+        "potencia"
+      ],
+      "embarazoSeguro": false,
+      "contraindicaciones": [
+        "lesion rodilla"
+      ],
+      "fatiga": 8,
+      "complejidad": 6,
+      "metabolico": true
+    },
+    {
+      "id": "squat_jump_180",
+      "nombre": "Squat jump 180°",
+      "grupoMuscular": [
+        "piernas"
+      ],
+      "musculosSecundarios": [
+        "core"
+      ],
+      "equipamiento": [],
+      "tipo": "potencia",
+      "bloque": "potencia",
+      "nivel": [
+        "intermedio"
+      ],
+      "objetivos": [
+        "potencia"
+      ],
+      "embarazoSeguro": false,
+      "contraindicaciones": [
+        "lesion rodilla"
+      ],
+      "fatiga": 8,
+      "complejidad": 6,
+      "metabolico": true
+    },
+    {
+      "id": "push_jerk",
+      "nombre": "Push jerk",
+      "grupoMuscular": [
+        "fullbody"
+      ],
+      "musculosSecundarios": [
+        "hombros"
+      ],
+      "equipamiento": [
+        "barra olimpica"
+      ],
+      "tipo": "potencia",
+      "bloque": "potencia",
+      "nivel": [
+        "avanzado"
+      ],
+      "objetivos": [
+        "potencia"
+      ],
+      "embarazoSeguro": false,
+      "contraindicaciones": [
+        "lesion hombro"
+      ],
+      "fatiga": 9,
+      "complejidad": 8,
+      "metabolico": true
+    },
+    {
+      "id": "split_jerk",
+      "nombre": "Split jerk",
+      "grupoMuscular": [
+        "fullbody"
+      ],
+      "musculosSecundarios": [
+        "piernas"
+      ],
+      "equipamiento": [
+        "barra olimpica"
+      ],
+      "tipo": "potencia",
+      "bloque": "potencia",
+      "nivel": [
+        "avanzado"
+      ],
+      "objetivos": [
+        "potencia"
+      ],
+      "embarazoSeguro": false,
+      "contraindicaciones": [
+        "lesion rodilla"
+      ],
+      "fatiga": 9,
+      "complejidad": 8,
+      "metabolico": true
+    },
+    {
+      "id": "curl_biceps_barra_w",
+      "nombre": "Curl biceps barra W",
+      "grupoMuscular": [
+        "biceps"
+      ],
+      "musculosSecundarios": [],
+      "equipamiento": [
+        "barra w de bisceps"
+      ],
+      "tipo": "aislamiento",
+      "bloque": "accesorio",
+      "nivel": [
+        "principiante",
+        "intermedio"
+      ],
+      "objetivos": [
+        "hipertrofia"
+      ],
+      "embarazoSeguro": true,
+      "contraindicaciones": [],
+      "fatiga": 5,
+      "complejidad": 4,
+      "metabolico": false
+    },
+    {
+      "id": "extension_triceps_polea",
+      "nombre": "Extensión triceps polea alta",
+      "grupoMuscular": [
+        "triceps"
+      ],
+      "musculosSecundarios": [],
+      "equipamiento": [
+        "polea alta"
+      ],
+      "tipo": "aislamiento",
+      "bloque": "accesorio",
+      "nivel": [
+        "principiante"
+      ],
+      "objetivos": [
+        "hipertrofia"
+      ],
+      "embarazoSeguro": true,
+      "contraindicaciones": [],
+      "fatiga": 5,
+      "complejidad": 4,
+      "metabolico": false
+    },
+    {
+      "id": "elev_lateral_manc",
+      "nombre": "Elevaciones laterales mancuernas",
+      "grupoMuscular": [
+        "hombros"
+      ],
+      "musculosSecundarios": [],
+      "equipamiento": [
+        "mancuernas"
+      ],
+      "tipo": "aislamiento",
+      "bloque": "accesorio",
+      "nivel": [
+        "principiante",
+        "intermedio"
+      ],
+      "objetivos": [
+        "hipertrofia"
+      ],
+      "embarazoSeguro": true,
+      "contraindicaciones": [
+        "lesion hombro"
+      ],
+      "fatiga": 5,
+      "complejidad": 4,
+      "metabolico": false
+    },
+    {
+      "id": "curl_biceps_manc_unilateral",
+      "nombre": "Curl biceps mancuerna unilateral",
+      "grupoMuscular": [
+        "biceps"
+      ],
+      "musculosSecundarios": [],
+      "equipamiento": [
+        "mancuernas"
+      ],
+      "tipo": "aislamiento",
+      "bloque": "accesorio",
+      "nivel": [
+        "principiante",
+        "intermedio"
+      ],
+      "objetivos": [
+        "hipertrofia"
+      ],
+      "embarazoSeguro": true,
+      "contraindicaciones": [],
+      "fatiga": 5,
+      "complejidad": 4,
+      "metabolico": false
+    },
+    {
+      "id": "extension_triceps_overhead_manc",
+      "nombre": "Extensión triceps overhead mancuerna",
+      "grupoMuscular": [
+        "triceps"
+      ],
+      "musculosSecundarios": [],
+      "equipamiento": [
+        "mancuernas"
+      ],
+      "tipo": "aislamiento",
+      "bloque": "accesorio",
+      "nivel": [
+        "principiante",
+        "intermedio"
+      ],
+      "objetivos": [
+        "hipertrofia"
+      ],
+      "embarazoSeguro": true,
+      "contraindicaciones": [
+        "lesion codo"
+      ],
+      "fatiga": 5,
+      "complejidad": 5,
+      "metabolico": false
+    },
+    {
+      "id": "face_pull_polea",
+      "nombre": "Face pull en polea",
+      "grupoMuscular": [
+        "hombros"
+      ],
+      "musculosSecundarios": [
+        "trapecios",
+        "espalda alta"
+      ],
+      "equipamiento": [
+        "polea alta"
+      ],
+      "tipo": "aislamiento",
+      "bloque": "accesorio",
+      "nivel": [
+        "principiante",
+        "intermedio"
+      ],
+      "objetivos": [
+        "salud",
+        "hipertrofia"
+      ],
+      "embarazoSeguro": true,
+      "contraindicaciones": [],
+      "fatiga": 4,
+      "complejidad": 4,
+      "metabolico": false
+    },
+    {
+      "id": "curl_concentrado",
+      "nombre": "Curl concentrado",
+      "grupoMuscular": [
+        "biceps"
+      ],
+      "musculosSecundarios": [],
+      "equipamiento": [
+        "mancuernas",
+        "banco plano"
+      ],
+      "tipo": "aislamiento",
+      "bloque": "accesorio",
+      "nivel": [
+        "principiante",
+        "intermedio"
+      ],
+      "objetivos": [
+        "hipertrofia"
+      ],
+      "embarazoSeguro": true,
+      "contraindicaciones": [],
+      "fatiga": 5,
+      "complejidad": 5,
+      "metabolico": false
+    },
+    {
+      "id": "kickback_triceps_manc",
+      "nombre": "Kickback triceps mancuerna",
+      "grupoMuscular": [
+        "triceps"
+      ],
+      "musculosSecundarios": [],
+      "equipamiento": [
+        "mancuernas"
+      ],
+      "tipo": "aislamiento",
+      "bloque": "accesorio",
+      "nivel": [
+        "principiante"
+      ],
+      "objetivos": [
+        "hipertrofia"
+      ],
+      "embarazoSeguro": true,
+      "contraindicaciones": [],
+      "fatiga": 5,
+      "complejidad": 4,
+      "metabolico": false
+    },
+    {
+      "id": "elev_frontal_barra_w",
+      "nombre": "Elevaciones frontales barra W",
+      "grupoMuscular": [
+        "hombros"
+      ],
+      "musculosSecundarios": [],
+      "equipamiento": [
+        "barra w de bisceps"
+      ],
+      "tipo": "aislamiento",
+      "bloque": "accesorio",
+      "nivel": [
+        "principiante",
+        "intermedio"
+      ],
+      "objetivos": [
+        "hipertrofia"
+      ],
+      "embarazoSeguro": true,
+      "contraindicaciones": [
+        "lesion hombro"
+      ],
+      "fatiga": 5,
+      "complejidad": 4,
+      "metabolico": false
+    },
+    {
+      "id": "curl_hammer_manc",
+      "nombre": "Curl hammer mancuernas",
+      "grupoMuscular": [
+        "biceps"
+      ],
+      "musculosSecundarios": [
+        "antebrazos"
+      ],
+      "equipamiento": [
+        "mancuernas"
+      ],
+      "tipo": "aislamiento",
+      "bloque": "accesorio",
+      "nivel": [
+        "principiante",
+        "intermedio"
+      ],
+      "objetivos": [
+        "hipertrofia"
+      ],
+      "embarazoSeguro": true,
+      "contraindicaciones": [],
+      "fatiga": 5,
+      "complejidad": 4,
+      "metabolico": false
+    },
+    {
+      "id": "french_press_barra",
+      "nombre": "French press con barra",
+      "grupoMuscular": [
+        "triceps"
+      ],
+      "musculosSecundarios": [],
+      "equipamiento": [
+        "barra w de bisceps",
+        "banco plano"
+      ],
+      "tipo": "aislamiento",
+      "bloque": "accesorio",
+      "nivel": [
+        "intermedio"
+      ],
+      "objetivos": [
+        "hipertrofia"
+      ],
+      "embarazoSeguro": true,
+      "contraindicaciones": [
+        "lesion codo"
+      ],
+      "fatiga": 6,
+      "complejidad": 5,
+      "metabolico": false
+    },
+    {
+      "id": "rear_delt_fly_manc",
+      "nombre": "Rear delt fly mancuernas",
+      "grupoMuscular": [
+        "hombros"
+      ],
+      "musculosSecundarios": [],
+      "equipamiento": [
+        "mancuernas",
+        "banco inclinado"
+      ],
+      "tipo": "aislamiento",
+      "bloque": "accesorio",
+      "nivel": [
+        "principiante",
+        "intermedio"
+      ],
+      "objetivos": [
+        "hipertrofia"
+      ],
+      "embarazoSeguro": true,
+      "contraindicaciones": [
+        "lesion hombro"
+      ],
+      "fatiga": 5,
+      "complejidad": 5,
+      "metabolico": false
+    },
+    {
+      "id": "curl_21s_barra",
+      "nombre": "Curl 21s con barra W",
+      "grupoMuscular": [
+        "biceps"
+      ],
+      "musculosSecundarios": [],
+      "equipamiento": [
+        "barra w de bisceps"
+      ],
+      "tipo": "aislamiento",
+      "bloque": "accesorio",
+      "nivel": [
+        "intermedio"
+      ],
+      "objetivos": [
+        "hipertrofia"
+      ],
+      "embarazoSeguro": true,
+      "contraindicaciones": [],
+      "fatiga": 6,
+      "complejidad": 6,
+      "metabolico": false
+    },
+    {
+      "id": "tricep_dips_banco",
+      "nombre": "Fondos en banco para triceps",
+      "grupoMuscular": [
+        "triceps"
+      ],
+      "musculosSecundarios": [],
+      "equipamiento": [
+        "banco plano"
+      ],
+      "tipo": "aislamiento",
+      "bloque": "accesorio",
+      "nivel": [
+        "principiante",
+        "intermedio"
+      ],
+      "objetivos": [
+        "hipertrofia"
+      ],
+      "embarazoSeguro": true,
+      "contraindicaciones": [
+        "lesion hombro"
+      ],
+      "fatiga": 6,
+      "complejidad": 5,
+      "metabolico": false
+    },
+    {
+      "id": "elev_lateral_polea",
+      "nombre": "Elevaciones laterales en polea",
+      "grupoMuscular": [
+        "hombros"
+      ],
+      "musculosSecundarios": [],
+      "equipamiento": [
+        "polea baja"
+      ],
+      "tipo": "aislamiento",
+      "bloque": "accesorio",
+      "nivel": [
+        "intermedio"
+      ],
+      "objetivos": [
+        "hipertrofia"
+      ],
+      "embarazoSeguro": true,
+      "contraindicaciones": [],
+      "fatiga": 5,
+      "complejidad": 5,
+      "metabolico": false
+    },
+    {
+      "id": "curl_preacher_manc",
+      "nombre": "Curl preacher mancuerna",
+      "grupoMuscular": [
+        "biceps"
+      ],
+      "musculosSecundarios": [],
+      "equipamiento": [
+        "mancuernas",
+        "banco inclinado"
+      ],
+      "tipo": "aislamiento",
+      "bloque": "accesorio",
+      "nivel": [
+        "principiante"
+      ],
+      "objetivos": [
+        "hipertrofia"
+      ],
+      "embarazoSeguro": true,
+      "contraindicaciones": [],
+      "fatiga": 5,
+      "complejidad": 5,
+      "metabolico": false
+    },
+    {
+      "id": "overhead_tricep_extension_doble",
+      "nombre": "Extensión triceps overhead doble mancuerna",
+      "grupoMuscular": [
+        "triceps"
+      ],
+      "musculosSecundarios": [],
+      "equipamiento": [
+        "mancuernas"
+      ],
+      "tipo": "aislamiento",
+      "bloque": "accesorio",
+      "nivel": [
+        "intermedio"
+      ],
+      "objetivos": [
+        "hipertrofia"
+      ],
+      "embarazoSeguro": true,
+      "contraindicaciones": [
+        "lesion codo"
+      ],
+      "fatiga": 6,
+      "complejidad": 5,
+      "metabolico": false
+    },
+    {
+      "id": "shrug_mancuernas",
+      "nombre": "Encogimientos de trapecio con mancuernas",
+      "grupoMuscular": [
+        "hombros"
+      ],
+      "musculosSecundarios": [
+        "trapecios"
+      ],
+      "equipamiento": [
+        "mancuernas"
+      ],
+      "tipo": "aislamiento",
+      "bloque": "accesorio",
+      "nivel": [
+        "principiante"
+      ],
+      "objetivos": [
+        "hipertrofia"
+      ],
+      "embarazoSeguro": true,
+      "contraindicaciones": [],
+      "fatiga": 5,
+      "complejidad": 4,
+      "metabolico": false
+    },
+    {
+      "id": "curl_zottman",
+      "nombre": "Curl Zottman",
+      "grupoMuscular": [
+        "biceps"
+      ],
+      "musculosSecundarios": [
+        "antebrazos"
+      ],
+      "equipamiento": [
+        "mancuernas"
+      ],
+      "tipo": "aislamiento",
+      "bloque": "accesorio",
+      "nivel": [
+        "intermedio"
+      ],
+      "objetivos": [
+        "hipertrofia"
+      ],
+      "embarazoSeguro": true,
+      "contraindicaciones": [],
+      "fatiga": 6,
+      "complejidad": 6,
+      "metabolico": false
+    },
+    {
+      "id": "tricep_pushdown_polea",
+      "nombre": "Pushdown triceps polea",
+      "grupoMuscular": [
+        "triceps"
+      ],
+      "musculosSecundarios": [],
+      "equipamiento": [
+        "polea alta"
+      ],
+      "tipo": "aislamiento",
+      "bloque": "accesorio",
+      "nivel": [
+        "principiante"
+      ],
+      "objetivos": [
+        "hipertrofia"
+      ],
+      "embarazoSeguro": true,
+      "contraindicaciones": [],
+      "fatiga": 5,
+      "complejidad": 4,
+      "metabolico": false
+    },
+    {
+      "id": "elev_frontal_plate",
+      "nombre": "Elevaciones frontales con disco",
+      "grupoMuscular": [
+        "hombros"
+      ],
+      "musculosSecundarios": [],
+      "equipamiento": [
+        "mancuernas"
+      ],
+      "tipo": "aislamiento",
+      "bloque": "accesorio",
+      "nivel": [
+        "principiante"
+      ],
+      "objetivos": [
+        "hipertrofia"
+      ],
+      "embarazoSeguro": true,
+      "contraindicaciones": [
+        "lesion hombro"
+      ],
+      "fatiga": 5,
+      "complejidad": 4,
+      "metabolico": false
+    },
+    {
+      "id": "curl_inclinado_manc",
+      "nombre": "Curl inclinado mancuernas",
+      "grupoMuscular": [
+        "biceps"
+      ],
+      "musculosSecundarios": [],
+      "equipamiento": [
+        "mancuernas",
+        "banco inclinado"
+      ],
+      "tipo": "aislamiento",
+      "bloque": "accesorio",
+      "nivel": [
+        "intermedio"
+      ],
+      "objetivos": [
+        "hipertrofia"
+      ],
+      "embarazoSeguro": true,
+      "contraindicaciones": [],
+      "fatiga": 6,
+      "complejidad": 5,
+      "metabolico": false
+    },
+    {
+      "id": "skull_crushers_barra_w",
+      "nombre": "Skull crushers con barra W",
+      "grupoMuscular": [
+        "triceps"
+      ],
+      "musculosSecundarios": [],
+      "equipamiento": [
+        "barra w de bisceps",
+        "banco plano"
+      ],
+      "tipo": "aislamiento",
+      "bloque": "accesorio",
+      "nivel": [
+        "intermedio"
+      ],
+      "objetivos": [
+        "hipertrofia"
+      ],
+      "embarazoSeguro": true,
+      "contraindicaciones": [
+        "lesion codo"
+      ],
+      "fatiga": 6,
+      "complejidad": 5,
+      "metabolico": false
+    },
+    {
+      "id": "rear_delt_row_polea",
+      "nombre": "Remo para deltoides posterior polea",
+      "grupoMuscular": [
+        "hombros"
+      ],
+      "musculosSecundarios": [],
+      "equipamiento": [
+        "polea baja"
+      ],
+      "tipo": "aislamiento",
+      "bloque": "accesorio",
+      "nivel": [
+        "intermedio"
+      ],
+      "objetivos": [
+        "hipertrofia"
+      ],
+      "embarazoSeguro": true,
+      "contraindicaciones": [],
+      "fatiga": 5,
+      "complejidad": 5,
+      "metabolico": false
+    },
+    {
+      "id": "curl_biceps_21s_manc",
+      "nombre": "Curl 21s mancuernas",
+      "grupoMuscular": [
+        "biceps"
+      ],
+      "musculosSecundarios": [],
+      "equipamiento": [
+        "mancuernas"
+      ],
+      "tipo": "aislamiento",
+      "bloque": "accesorio",
+      "nivel": [
+        "intermedio"
+      ],
+      "objetivos": [
+        "hipertrofia"
+      ],
+      "embarazoSeguro": true,
+      "contraindicaciones": [],
+      "fatiga": 6,
+      "complejidad": 6,
+      "metabolico": false
+    },
+    {
+      "id": "tricep_extension_unilateral_polea",
+      "nombre": "Extensión triceps unilateral polea",
+      "grupoMuscular": [
+        "triceps"
+      ],
+      "musculosSecundarios": [],
+      "equipamiento": [
+        "polea alta"
+      ],
+      "tipo": "aislamiento",
+      "bloque": "accesorio",
+      "nivel": [
+        "principiante"
+      ],
+      "objetivos": [
+        "hipertrofia"
+      ],
+      "embarazoSeguro": true,
+      "contraindicaciones": [],
+      "fatiga": 5,
+      "complejidad": 5,
+      "metabolico": false
+    },
+    {
+      "id": "shrug_barra_olimpica",
+      "nombre": "Encogimientos barra olímpica",
+      "grupoMuscular": [
+        "hombros"
+      ],
+      "musculosSecundarios": [
+        "trapecios"
+      ],
+      "equipamiento": [
+        "barra olimpica"
+      ],
+      "tipo": "aislamiento",
+      "bloque": "accesorio",
+      "nivel": [
+        "intermedio"
+      ],
+      "objetivos": [
+        "hipertrofia"
+      ],
+      "embarazoSeguro": true,
+      "contraindicaciones": [],
+      "fatiga": 6,
+      "complejidad": 5,
+      "metabolico": false
+    },
+    {
+      "id": "curl_biceps_banda",
+      "nombre": "Curl biceps con bandas",
+      "grupoMuscular": [
+        "biceps"
+      ],
+      "musculosSecundarios": [],
+      "equipamiento": [
+        "bandas"
+      ],
+      "tipo": "aislamiento",
+      "bloque": "accesorio",
+      "nivel": [
+        "principiante"
+      ],
+      "objetivos": [
+        "hipertrofia"
+      ],
+      "embarazoSeguro": true,
+      "contraindicaciones": [],
+      "fatiga": 4,
+      "complejidad": 4,
+      "metabolico": false
+    },
+    {
+      "id": "diamond_push_up",
+      "nombre": "Flexiones diamante (triceps)",
+      "grupoMuscular": [
+        "triceps"
+      ],
+      "musculosSecundarios": [
+        "pecho"
+      ],
+      "equipamiento": [],
+      "tipo": "aislamiento",
+      "bloque": "accesorio",
+      "nivel": [
+        "intermedio"
+      ],
+      "objetivos": [
+        "fuerza",
+        "hipertrofia"
+      ],
+      "embarazoSeguro": true,
+      "contraindicaciones": [
+        "lesion muñeca"
+      ],
+      "fatiga": 6,
+      "complejidad": 5,
+      "metabolico": false
+    },
+    {
+      "id": "elev_lateral_kettlebell",
+      "nombre": "Elevaciones laterales kettlebell",
+      "grupoMuscular": [
+        "hombros"
+      ],
+      "musculosSecundarios": [],
+      "equipamiento": [
+        "kettlebell"
+      ],
+      "tipo": "aislamiento",
+      "bloque": "accesorio",
+      "nivel": [
+        "principiante"
+      ],
+      "objetivos": [
+        "hipertrofia"
+      ],
+      "embarazoSeguro": true,
+      "contraindicaciones": [],
+      "fatiga": 5,
+      "complejidad": 4,
+      "metabolico": false
+    },
+    {
+      "id": "preacher_curl_barra_w",
+      "nombre": "Curl preacher barra W",
+      "grupoMuscular": [
+        "biceps"
+      ],
+      "musculosSecundarios": [],
+      "equipamiento": [
+        "barra w de bisceps",
+        "banco inclinado"
+      ],
+      "tipo": "aislamiento",
+      "bloque": "accesorio",
+      "nivel": [
+        "intermedio"
+      ],
+      "objetivos": [
+        "hipertrofia"
+      ],
+      "embarazoSeguro": true,
+      "contraindicaciones": [],
+      "fatiga": 6,
+      "complejidad": 5,
+      "metabolico": false
+    },
+    {
+      "id": "tricep_dips_asistidos",
+      "nombre": "Fondos asistidos triceps (banda)",
+      "grupoMuscular": [
+        "triceps"
+      ],
+      "musculosSecundarios": [],
+      "equipamiento": [
+        "bandas",
+        "rack dominadas"
+      ],
+      "tipo": "aislamiento",
+      "bloque": "accesorio",
+      "nivel": [
+        "principiante",
+        "intermedio"
+      ],
+      "objetivos": [
+        "hipertrofia"
+      ],
+      "embarazoSeguro": true,
+      "contraindicaciones": [
+        "lesion hombro"
+      ],
+      "fatiga": 6,
+      "complejidad": 6,
+      "metabolico": false
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+NICROSS/
+
+ Perfil.js
+ Constantes.js
+ ClasificadorNivel.js
+ GeneradorSemana.js
+ GeneradorSesion.js
+ SelectorEjercicios.js
+ ControlFatiga.js
+ GeneradorNICROSS.js
+
+
+
+
+ barra olímpica: si
+ barra w de bisceps:si
+ barra romana:si
+ rack de dominadas:si
+rack sentadilla: si
+banco plano: si
+banco inclinado: si
+mancuernas: si
+polea alta: si
+polea baja: si
+bandas: si
+kettlebells: maximo 10 kilos
+cajón pliométrico: si
+trineo: no
+doble polea:si
+rueda de abdominales:si
+ball fit:si
+bicicleta fija:no
+sillon de cuadriceps:si

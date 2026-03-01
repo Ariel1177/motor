@@ -1,0 +1,829 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>NICROSS - Generador de Rutinas Personalizadas</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+      min-height: 100vh;
+      padding: 20px;
+    }
+
+    .container {
+      max-width: 1200px;
+      margin: 0 auto;
+      background: white;
+      border-radius: 10px;
+      box-shadow: 0 10px 40px rgba(0, 0, 0, 0.2);
+      overflow: hidden;
+    }
+
+    .header {
+      background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+      color: white;
+      padding: 40px 20px;
+      text-align: center;
+    }
+
+    .header h1 {
+      font-size: 2.5em;
+      margin-bottom: 10px;
+    }
+
+    .header p {
+      font-size: 1.1em;
+      opacity: 0.9;
+    }
+
+    .content {
+      padding: 40px;
+    }
+
+    .form-group {
+      margin-bottom: 20px;
+    }
+
+    label {
+      display: block;
+      font-weight: 600;
+      margin-bottom: 8px;
+      color: #333;
+    }
+
+    select {
+      width: 100%;
+      padding: 12px;
+      border: 2px solid #ddd;
+      border-radius: 5px;
+      font-size: 1em;
+      cursor: pointer;
+      transition: border-color 0.3s;
+    }
+
+    input[type="number"],
+    input[type="text"] {
+      width: 100%;
+      padding: 12px;
+      border: 2px solid #ddd;
+      border-radius: 5px;
+      font-size: 1em;
+      transition: border-color 0.3s;
+    }
+
+    input[type="number"]:focus,
+    input[type="text"]:focus,
+    select:focus {
+      outline: none;
+      border-color: #667eea;
+    }
+
+    .checkbox-group {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      margin-top: 10px;
+    }
+
+    input[type="checkbox"] {
+      width: 18px;
+      height: 18px;
+      cursor: pointer;
+    }
+
+    .checkbox-label {
+      margin-bottom: 10px;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      font-weight: 600;
+      color: #333;
+    }
+
+    .form-row {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 20px;
+      margin-bottom: 30px;
+    }
+
+    button {
+      background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+      color: white;
+      border: none;
+      padding: 14px 40px;
+      font-size: 1.1em;
+      border-radius: 5px;
+      cursor: pointer;
+      transition: transform 0.2s, box-shadow 0.2s;
+      font-weight: 600;
+    }
+
+    button:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 5px 20px rgba(102, 126, 234, 0.4);
+    }
+
+    button:active {
+      transform: translateY(0);
+    }
+
+    #resultado {
+      margin-top: 40px;
+    }
+
+    .rutina-container {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+      gap: 20px;
+    }
+
+    .bloque {
+      background: #f8f9fa;
+      border-left: 4px solid #667eea;
+      padding: 20px;
+      border-radius: 5px;
+    }
+
+    .bloque h3 {
+      color: #667eea;
+      margin-bottom: 15px;
+      font-size: 1.3em;
+      text-transform: uppercase;
+    }
+
+    .ejercicio {
+      background: white;
+      padding: 12px;
+      margin-bottom: 10px;
+      border-radius: 4px;
+      border-left: 3px solid #764ba2;
+    }
+
+    .ejercicio-nombre {
+      font-weight: 600;
+      color: #333;
+      margin-bottom: 5px;
+    }
+
+    .ejercicio-info {
+      font-size: 0.9em;
+      color: #666;
+    }
+
+    .loading {
+      text-align: center;
+      color: #667eea;
+      font-size: 1.1em;
+    }
+
+    .error {
+      background: #fee;
+      border: 1px solid #fcc;
+      color: #c00;
+      padding: 15px;
+      border-radius: 5px;
+      margin-top: 20px;
+    }
+
+    @media (max-width: 768px) {
+      .form-row {
+        grid-template-columns: 1fr;
+      }
+
+      .header h1 {
+        font-size: 1.8em;
+      }
+    }
+  </style>
+</head>
+
+<body>
+  <div class="container">
+    <div class="header">
+      <h1>🏋️ NICROSS</h1>
+      <p>Generador Inteligente de Rutinas Personalizadas</p>
+    </div>
+
+    <div class="content">
+      <h2 style="color: #333; margin-bottom: 30px;">📋 Datos del Cliente</h2>
+
+      <!-- Datos Personales -->
+      <div
+        style="display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 20px; margin-bottom: 30px;">
+        <div class="form-group">
+          <label for="nombre">👤 Nombre</label>
+          <input type="text" id="nombre" placeholder="Juan García" value="Juan García">
+        </div>
+
+        <div class="form-group">
+          <label for="sexo">⚧ Sexo</label>
+          <select id="sexo">
+            <option value="M">Masculino</option>
+            <option value="F">Femenino</option>
+            <option value="O">Otro</option>
+          </select>
+        </div>
+
+        <div class="form-group">
+          <label for="edad">📅 Edad (años)</label>
+          <input type="number" id="edad" value="28" min="10" max="100">
+        </div>
+
+        <div class="form-group">
+          <label for="peso">⚖️ Peso (kg)</label>
+          <input type="number" id="peso" value="75" min="30" max="300" step="0.5">
+        </div>
+
+        <div class="form-group">
+          <label for="altura">📏 Altura (cm)</label>
+          <input type="number" id="altura" value="178" min="100" max="220">
+        </div>
+
+        <div class="form-group">
+          <label for="experiencia">💪 Experiencia (meses)</label>
+          <input type="number" id="experiencia" value="12" min="0" max="600">
+        </div>
+      </div>
+
+      <!-- Entrenamiento -->
+      <div
+        style="display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 20px; margin-bottom: 30px;">
+        <div class="form-group">
+          <label for="nivel">🎯 Nivel de Entrenamiento <span style="font-size: 0.8em; color: #999;">(Se calcula
+              automáticamente por experiencia)</span></label>
+          <select id="nivel">
+            <option value="N1">🟢 N1 - Sedentario (0-3 meses)</option>
+            <option value="N2">🟡 N2 - Inicial Activo (3-12 meses)</option>
+            <option value="N3" selected>🟠 N3 - Intermedio (1-5 años)</option>
+            <option value="N4">🔴 N4 - Avanzado (5+ años)</option>
+          </select>
+        </div>
+
+        <div class="form-group">
+          <label for="objetivo">🏆 Objetivo Principal</label>
+          <select id="objetivo">
+            <option value="hipertrofia" selected>💪 Hipertrofia</option>
+            <option value="fuerza">⭐ Fuerza</option>
+            <option value="resistencia">🔥 Resistencia</option>
+            <option value="definicion">✂️ Definición</option>
+          </select>
+        </div>
+
+        <div class="form-group">
+          <label for="frecuencia">📅 Frecuencia (días/semana)</label>
+          <select id="frecuencia">
+            <option value="2">2 días</option>
+            <option value="3">3 días</option>
+            <option value="4" selected>4 días</option>
+            <option value="5">5 días</option>
+            <option value="6">6 días</option>
+          </select>
+        </div>
+
+        <div class="form-group">
+          <label for="tipoGeneracion">📅 Tipo de Generación</label>
+          <select id="tipoGeneracion">
+            <option value="rutina">Rutina única (1 día)</option>
+            <option value="mesociclo" selected>Mesociclo completo (5 semanas con progresión)</option>
+          </select>
+        </div>
+      </div>
+
+      <!-- Consideraciones Especiales -->
+      <div style="background: #f8f9fa; padding: 20px; border-radius: 5px; margin-bottom: 30px;">
+        <h3 style="color: #333; margin-bottom: 15px;">⚠️ Consideraciones Especiales</h3>
+
+        <div class="form-group">
+          <label for="lesiones">🏥 Lesiones o Limitaciones (separadas por coma)</label>
+          <input type="text" id="lesiones" placeholder="ej: espalda, rodilla derecha">
+        </div>
+
+        <div style="margin-top: 15px;">
+          <label class="checkbox-label">
+            <input type="checkbox" id="embarazo">
+            🤰 ¿Está embarazada?
+          </label>
+        </div>
+      </div>
+
+      <!-- Botón Generar -->
+      <div style="display: flex; gap: 10px;">
+        <button onclick="generar()" style="flex: 1;">✨ Generar Rutina Personalizada</button>
+        <button onclick="resetearForm()" style="background: #999; flex: 1;">🔄 Limpiar</button>
+      </div>
+
+      <div id="resultado"></div>
+    </div>
+  </div>
+
+
+  <script type="module">
+    import PlanificadorV2 from "./engine/v2/index.js"
+    import BaseEjerciciosNICROSS from "./data/BaseEjerciciosNICROSS.json" with { type: "json" }
+    import { generarRutinaNICROSS } from "./engine/generarRutinasNICROSS.js"
+    import generarMesocicloNICROSS from "./engine/mesociclosNICROSS.js"
+
+    window.generar = function () {
+      try {
+        // Recopilar datos del formulario
+        const tipoGeneracion = document.getElementById("tipoGeneracion").value
+
+        const usuario = {
+          name: document.getElementById("nombre").value,
+          sex: document.getElementById("sexo").value,
+          age: parseInt(document.getElementById("edad").value),
+          weight: parseFloat(document.getElementById("peso").value),
+          height: parseInt(document.getElementById("altura").value),
+          experience: parseInt(document.getElementById("experiencia").value),
+          level: document.getElementById("nivel").value,
+          objective: document.getElementById("objetivo").value,
+          frequency: parseInt(document.getElementById("frecuencia").value),
+          injuries: document.getElementById("lesiones").value
+            .split(",")
+            .map(l => l.trim())
+            .filter(l => l.length > 0),
+          pregnant: document.getElementById("embarazo").checked,
+          weeks: 6,
+          equipment: ['barbell', 'dumbbell', 'machine']
+        }
+
+        // Generar según tipo - Usar V2 para mesociclo
+        if (tipoGeneracion === "mesociclo") {
+          // 🚀 USAR NUEVO SISTEMA V2
+          const mesocycleV2 = PlanificadorV2.generateMesociclo(usuario)
+          mostrarMesocicloV2(mesocycleV2)
+        } else {
+          // Mantener sistema legacy para rutinas únicas
+          const usuarioLegacy = {
+            nombre: usuario.name,
+            sexo: usuario.sex,
+            edad: usuario.age,
+            peso: usuario.weight,
+            altura: usuario.height,
+            experienciaMeses: usuario.experience,
+            nivel: usuario.level,
+            objetivo: usuario.objective,
+            frecuencia: usuario.frequency,
+            lesiones: usuario.injuries,
+            embarazo: usuario.pregnant
+          }
+          const rutina = generarRutinaNICROSS(usuarioLegacy, BaseEjerciciosNICROSS)
+          mostrarRutina(rutina)
+        }
+      } catch (error) {
+        document.getElementById("resultado").innerHTML = `
+          <div class="error">
+            <strong>⚠️ Error:</strong> ${error.message}
+          </div>
+        `
+        console.error(error)
+      }
+    }
+
+    window.resetearForm = function () {
+      document.getElementById("nombre").value = "Juan García"
+      document.getElementById("sexo").value = "M"
+      document.getElementById("edad").value = "28"
+      document.getElementById("peso").value = "75"
+      document.getElementById("altura").value = "178"
+      document.getElementById("experiencia").value = "12"
+      document.getElementById("nivel").value = "N3"
+      document.getElementById("objetivo").value = "hipertrofia"
+      document.getElementById("frecuencia").value = "4"
+      document.getElementById("lesiones").value = ""
+      document.getElementById("embarazo").checked = false
+      document.getElementById("resultado").innerHTML = ""
+    }
+
+    function mostrarResumenUsuario(usuario) {
+      const imc = (usuario.peso / ((usuario.altura / 100) ** 2)).toFixed(1)
+      const experienciaAños = (usuario.experienciaMeses / 12).toFixed(1)
+
+      const nivelDescripciones = {
+        "N1": "Sedentario (0-3 meses)",
+        "N2": "Inicial Activo (3-12 meses)",
+        "N3": "Intermedio (1-5 años)",
+        "N4": "Avanzado (5+ años)"
+      }
+
+      let html = `
+        <div style="background: #e3f2fd; border: 2px solid #667eea; padding: 20px; border-radius: 5px; margin-bottom: 30px;">
+          <h3 style="color: #667eea; margin-bottom: 15px;">👤 Perfil del Cliente: ${usuario.nombre}</h3>
+          <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 15px;">
+            <div><strong>Sexo:</strong> ${usuario.sexo === 'M' ? 'Masculino' : usuario.sexo === 'F' ? 'Femenino' : 'Otro'}</div>
+            <div><strong>Edad:</strong> ${usuario.edad} años</div>
+            <div><strong>Peso:</strong> ${usuario.peso} kg</div>
+            <div><strong>Altura:</strong> ${usuario.altura} cm</div>
+            <div><strong>IMC:</strong> ${imc} ${imc < 18.5 ? '(Bajo peso)' : imc < 25 ? '(Normal)' : imc < 30 ? '(Sobrepeso)' : '(Obeso)'}</div>
+            <div><strong>Experiencia:</strong> ${experienciaAños} años (${usuario.experienciaMeses} meses)</div>
+            <div><strong>Nivel NICROSS:</strong> ${nivelDescripciones[usuario.nivel] || usuario.nivel}</div>
+            <div><strong>Objetivo:</strong> ${usuario.objetivo.charAt(0).toUpperCase() + usuario.objetivo.slice(1)}</div>
+            <div><strong>Frecuencia:</strong> ${usuario.frecuencia} días/semana</div>
+            ${usuario.lesiones.length > 0 ? `<div style="grid-column: 1/-1;"><strong>⚠️ Lesiones:</strong> ${usuario.lesiones.join(", ")}</div>` : ''}
+            ${usuario.embarazo ? `<div style="grid-column: 1/-1;"><strong>🤰 Estado:</strong> Embarazada - Se aplican restricciones especiales</div>` : ''}
+          </div>
+        </div>
+      `
+      document.getElementById("resultado").innerHTML = html
+    }
+
+    function mostrarRutina(rutina) {
+      let html = document.getElementById("resultado").innerHTML
+
+      // ============================================
+      // RESUMEN DE LA RUTINA
+      // ============================================
+      html += `
+        <div style="background: #f0f4ff; border: 2px solid #667eea; padding: 20px; border-radius: 5px; margin-bottom: 30px;">
+          <h3 style="color: #667eea; margin-bottom: 15px;">📊 Resumen de Rutina</h3>
+          <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 15px;">
+            <div><strong>Ejercicios:</strong> ${rutina.resumen.ejerciciosTotales} (máx 8)</div>
+            <div><strong>Series totales:</strong> ${rutina.resumen.seriesTotales} (máx 22)</div>
+            <div><strong>Duración:</strong> ~${rutina.resumen.duracionEstimada} min (60-65 min)</div>
+            <div><strong>Intensidad promedio:</strong> ${rutina.resumen.intensidadPromedio}%</div>
+            <div style="grid-column: 1/-1;"><strong>✅ Validación:</strong> ${rutina.resumen.validacionLimites.ejerciciosOK &&
+          rutina.resumen.validacionLimites.seriesOK ?
+          'Todos los límites respetados' :
+          '⚠️ Verificar límites'
+        }</div>
+          </div>
+        </div>
+      `
+
+      // ============================================
+      // BLOQUES DE SESIÓN
+      // ============================================
+      html += '<h3 style="color: #667eea; margin-top: 30px; margin-bottom: 20px;">🏋️ Estructura de Sesión</h3>'
+      html += '<div class="rutina-container">'
+
+      // ACTIVACIÓN
+      if (rutina.bloques.activacion) {
+        const bloque = rutina.bloques.activacion
+        html += `<div class="bloque">`
+        html += `<h3>✓ ${bloque.nombre}</h3>`
+        html += `<p style="font-size: 0.9em; color: #666; margin-bottom: 10px;"><em>${bloque.proposito}</em></p>`
+
+        bloque.ejercicios?.forEach((ej, idx) => {
+          html += `<div class="ejercicio">`
+          html += `<div class="ejercicio-nombre">${idx + 1}. ${ej.nombre}</div>`
+          html += `<div class="ejercicio-info">${ej.reps} | ${ej.intensidad}</div>`
+          html += `</div>`
+        })
+
+        html += `</div>`
+      }
+
+      // PRINCIPAL
+      if (rutina.bloques.principal) {
+        const bloque = rutina.bloques.principal
+        html += `<div class="bloque">`
+        html += `<h3>⭐ ${bloque.nombre}</h3>`
+        html += `<p style="font-size: 0.9em; color: #666; margin-bottom: 10px;"><em>${bloque.proposito}</em></p>`
+
+        bloque.ejercicios?.forEach((ej, idx) => {
+          html += `<div class="ejercicio">`
+          html += `<div class="ejercicio-nombre">${idx + 1}. ${ej.nombre}</div>`
+          html += `<div class="ejercicio-info">`
+          html += `${ej.series}x${ej.repeticiones} | ${ej.intensidad}% | ${ej.velocidad}`
+          html += `</div>`
+          if (ej.tempoEjecucion) {
+            html += `<div class="ejercicio-info" style="font-size: 0.8em;">Tempo: ${ej.tempoEjecucion} | Descanso: ${ej.descanso}</div>`
+          }
+          if (ej.notas) {
+            html += `<div class="ejercicio-info" style="font-size: 0.8em; font-style: italic;">📝 ${ej.notas}</div>`
+          }
+          html += `</div>`
+          html += `</div>`
+        })
+
+        html += `</div>`
+      }
+
+      // COMPLEMENTARIO
+      if (rutina.bloques.complementario) {
+        const bloque = rutina.bloques.complementario
+        html += `<div class="bloque">`
+        html += `<h3>💪 ${bloque.nombre}</h3>`
+        html += `<p style="font-size: 0.9em; color: #666; margin-bottom: 10px;"><em>${bloque.proposito}</em></p>`
+
+        bloque.ejercicios?.forEach((ej, idx) => {
+          html += `<div class="ejercicio">`
+          html += `<div class="ejercicio-nombre">${idx + 1}. ${ej.nombre}</div>`
+          html += `<div class="ejercicio-info">`
+          html += `${ej.series}x${ej.repeticiones} | ${ej.intensidad}% | ${ej.velocidad}`
+          html += `</div>`
+          html += `</div>`
+        })
+
+        html += `</div>`
+      }
+
+      // CORE
+      if (rutina.bloques.core) {
+        const bloque = rutina.bloques.core
+        html += `<div class="bloque">`
+        html += `<h3>🔧 ${bloque.nombre}</h3>`
+        html += `<p style="font-size: 0.9em; color: #666; margin-bottom: 10px;"><em>${bloque.proposito}</em></p>`
+
+        bloque.ejercicios?.forEach((ej, idx) => {
+          html += `<div class="ejercicio">`
+          html += `<div class="ejercicio-nombre">${idx + 1}. ${ej.nombre}</div>`
+          html += `<div class="ejercicio-info">${ej.series}x${ej.repeticiones}</div>`
+          html += `</div>`
+        })
+
+        html += `</div>`
+      }
+
+      html += '</div>'
+
+      // ============================================
+      // AVISOS Y NOTAS
+      // ============================================
+      if (rutina.resumen.validacionLimites.avisos.length > 0) {
+        html += `
+          <div style="background: #fff3cd; border: 1px solid #ffc107; padding: 15px; border-radius: 5px; margin-top: 20px;">
+            <strong>📌 Avisos:</strong>
+            <ul style="margin: 10px 0 0 20px; padding: 0;">
+              ${rutina.resumen.validacionLimites.avisos.map(a => `<li>${a}</li>`).join('')}
+            </ul>
+          </div>
+        `
+      }
+
+      document.getElementById("resultado").innerHTML = html
+    }
+
+    function mostrarMesociclo(mesociclo) {
+      let html = `<div style="margin-top: 30px;">`
+
+      // Título
+      html += `<h2 class="bloque" style="background: linear-gradient(135deg, #667eea 0%, #764ba2 100%); color: white; padding: 20px; border-radius: 5px; margin-bottom: 20px;">`
+      html += `📅 MESOCICLO COMPLETO - ${mesociclo.usuario.nombre}`
+      html += `</h2>`
+
+      // Configuración
+      html += `<div style="background: #e8f4f8; padding: 15px; border-radius: 5px; margin-bottom: 20px;">`
+      html += `<p><strong>Duración:</strong> ${mesociclo.configuracion.duracionSemanas} semanas</p>`
+      html += `<p><strong>Filosofía:</strong> ${mesociclo.configuracion.filosofia}</p>`
+      html += `</div>`
+
+      // Tabs por semana
+      html += `<div style="display: flex; gap: 10px; margin-bottom: 20px; flex-wrap: wrap;">`
+      mesociclo.semanas.forEach((s, idx) => {
+        html += `<button onclick="document.getElementById('semana-${idx}').scrollIntoView({behavior: 'smooth'})" style="padding: 10px 15px; background: ${idx === 0 ? '#667eea' : '#ddd'}; color: ${idx === 0 ? 'white' : 'black'}; border: none; border-radius: 5px; cursor: pointer; font-weight: bold;">`
+        html += `Semana ${s.numero}`
+        html += `</button>`
+      })
+      html += `</div>`
+
+      // Semanas
+      mesociclo.semanas.forEach((semana, semanaIdx) => {
+        html += `<div id="semana-${semanaIdx}" style="margin-bottom: 40px; padding: 20px; background: linear-gradient(135deg, rgba(102, 126, 234, 0.1) 0%, rgba(118, 75, 162, 0.1) 100%); border-radius: 5px;">`
+
+        // Header de semana
+        html += `<h3 style="background: linear-gradient(135deg, #667eea 0%, #764ba2 100%); color: white; padding: 15px; border-radius: 5px; margin-bottom: 15px;">`
+        html += `${semana.titulo} | RPE ${semana.moduloRPE}`
+        html += `</h3>`
+
+        // Info de semana
+        html += `<div style="display: grid; grid-template-columns: repeated(4, 1fr); gap: 15px; margin-bottom: 20px;">`
+        html += `<div><strong>Enfoque:</strong> ${semana.enfoque}</div>`
+        html += `<div><strong>Intensidad:</strong> ${semana.intensidadPromedio}%</div>`
+        html += `<div><strong>Volumen:</strong> ${semana.volumen}</div>`
+        html += `<div><strong>Descripción:</strong> ${semana.descripcion}</div>`
+        html += `</div>`
+
+        // Días de la semana
+        semana.dias.forEach((dia, diaIdx) => {
+          html += `<div style="border-left: 4px solid #667eea; padding: 15px; margin-bottom: 15px; background: white; border-radius: 3px;">`
+
+          html += `<h4 style="margin-bottom: 10px; color: #667eea;">🏋️ ${dia.titulo}</h4>`
+          html += `<p style="font-size: 0.9em; color: #666; margin-bottom: 10px;">Patrón: <strong>${dia.patron || 'mixed'}</strong></p>`
+
+          // Bloques del día
+          dia.bloques.forEach((bloque, bloqueIdx) => {
+            html += `<div style="background: #f8f9fa; padding: 10px; border-radius: 3px; margin-bottom: 10px;">`
+
+            if (bloque.tipo === 'metabolico') {
+              html += `<h5 style="color: #667eea; margin-bottom: 8px;">${bloque.titulo}</h5>`
+              html += `<ul style="margin-left: 20px;">`
+              bloque.ejercicios.forEach(ej => {
+                html += `<li style="margin-bottom: 5px;">${ej.descripcion}</li>`
+              })
+              html += `</ul>`
+              if (bloque.final) {
+                html += `<p style="margin-top: 10px; font-weight: bold; color: #667eea;">Final: ${bloque.final}</p>`
+              }
+            } else {
+              html += `<h5 style="color: #667eea; margin-bottom: 8px;">${bloque.titulo}</h5>`
+
+              bloque.ejercicios?.forEach((ej, ejIdx) => {
+                html += `<div style="margin-left: 15px; margin-bottom: 8px; padding: 8px; background: white; border-radius: 3px; border-left: 3px solid #764ba2;">`
+
+                html += `<div><strong>${ejIdx + 1}. ${ej.nombre}</strong>`
+                if (ej.variacion) html += ` <em>(${ej.variacion})</em>`
+                html += `</div>`
+
+                if (ej.series && ej.series.length > 0) {
+                  html += `<div style="font-size: 0.9em; margin-top: 5px;">`
+                  ej.series.forEach((s, idx) => {
+                    html += `<div>Serie ${s.serie || idx + 1}: `
+                    if (s.reps) html += `${s.reps} reps`
+                    if (s.peso) html += ` @ ${s.peso} kg`
+                    if (s.duracion) html += ` ${s.duracion}`
+                    if (s.notas) html += ` <em>(${s.notas})</em>`
+                    html += `</div>`
+                  })
+                  html += `</div>`
+                }
+
+                html += `</div>`
+              })
+            }
+
+            html += `</div>`
+          })
+
+          html += `</div>`
+        })
+
+        html += `</div>`
+      })
+
+      html += `</div>`
+
+      document.getElementById("resultado").innerHTML = html
+    }
+
+    // ═══════════════════════════════════════════════════════════════
+    // MOSTRAR MESOCICLO V2 (PROFESSIONAL OUTPUT)
+    // ═══════════════════════════════════════════════════════════════
+    function mostrarMesocicloV2(mesocycleV2) {
+      let html = `<div style="margin-top: 30px;">`
+
+      // HEADER
+      html += `<div style="background: linear-gradient(135deg, #667eea 0%, #764ba2 100%); color: white; padding: 20px; border-radius: 5px; margin-bottom: 20px;">`
+      html += `<h2 style="margin-bottom: 10px;">📅 MESOCICLO V2 (SISTEMA PROFESIONAL)</h2>`
+      html += `<p><strong>${mesocycleV2.user.name}</strong> | Nivel ${mesocycleV2.user.level} | ${mesocycleV2.user.goal}</p>`
+      html += `</div>`
+
+      // USER PROFILE
+      html += `<div style="background: #e3f2fd; border-left: 4px solid #667eea; padding: 15px; border-radius: 5px; margin-bottom: 20px;">`
+      html += `<h3 style="color: #667eea; margin-bottom: 10px;">👤 Perfil</h3>`
+      html += `<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: 15px;">`
+      html += `<div><strong>Edad:</strong> ${mesocycleV2.user.age} años</div>`
+      html += `<div><strong>Peso:</strong> ${mesocycleV2.user.weight} kg</div>`
+      html += `<div><strong>Sexo:</strong> ${mesocycleV2.user.sex === 'M' ? 'Masculino' : 'Femenino'}</div>`
+      html += `<div><strong>Nivel:</strong> ${mesocycleV2.user.level}</div>`
+      html += `<div><strong>Frecuencia:</strong> ${mesocycleV2.config.frequency} días/semana</div>`
+      html += `<div><strong>Duración:</strong> ${mesocycleV2.config.weeks} semanas</div>`
+      html += `</div>`
+      html += `</div>`
+
+      // STATISTICS
+      html += `<div style="background: #f0f4ff; border-left: 4px solid #667eea; padding: 15px; border-radius: 5px; margin-bottom: 20px;">`
+      html += `<h3 style="color: #667eea; margin-bottom: 10px;">📊 Estadísticas del Mesociclo</h3>`
+      const stats = mesocycleV2.statistics
+      html += `<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: 15px;">`
+      html += `<div><strong>Total de Sesiones:</strong> ${stats.totalSessions}</div>`
+      html += `<div><strong>Total de Ejercicios:</strong> ${stats.totalExercises}</div>`
+      html += `<div><strong>Total de Series:</strong> ${stats.totalSeries}</div>`
+      html += `<div><strong>Volumen Total:</strong> ${stats.totalVolume.toFixed(0)} kg·reps</div>`
+      html += `<div><strong>Duración Total:</strong> ${stats.totalDurationHours} horas</div>`
+      html += `<div><strong>Sesión Promedio:</strong> ${stats.averageSessionDuration} min</div>`
+      html += `</div>`
+      html += `</div>`
+
+      // VALIDATION
+      if (mesocycleV2.validation.valid) {
+        html += `<div style="background: #e8f5e9; border-left: 4px solid #4caf50; padding: 15px; border-radius: 5px; margin-bottom: 20px;">`
+        html += `<h3 style="color: #2e7d32;">✅ Validación Exitosa</h3>`
+        html += `<p>Todos los límites NICROSS respetados</p>`
+        html += `</div>`
+      } else if (mesocycleV2.validation.warnings.length > 0) {
+        html += `<div style="background: #fff3e0; border-left: 4px solid #ff9800; padding: 15px; border-radius: 5px; margin-bottom: 20px;">`
+        html += `<h3 style="color: #e65100;">⚠️ Advertencias</h3>`
+        html += `<ul>${mesocycleV2.validation.warnings.map(w => `<li>${w}</li>`).join('')}</ul>`
+        html += `</div>`
+      }
+
+      // SEMANAS (TABS)
+      html += `<div style="margin-bottom: 20px;">`
+      html += `<h3 style="color: #667eea; margin-bottom: 10px;">📆 Semanas del Mesociclo</h3>`
+      html += `<div style="display: flex; gap: 10px; flex-wrap: wrap;">`
+      mesocycleV2.weeks.forEach((w, idx) => {
+        const phaseEmoji = {
+          'accumulation': '📈',
+          'high_accumulation': '📈📈',
+          'intensification': '💪',
+          'deload': '😴',
+          'consolidation': '✨'
+        }[w.phase] || '⚪'
+
+        html += `<button onclick="document.getElementById('week-${idx}').scrollIntoView({behavior: 'smooth'})" style="padding: 10px 15px; background: ${idx === 0 ? '#667eea' : '#ddd'}; color: ${idx === 0 ? 'white' : '#333'}; border: none; border-radius: 5px; cursor: pointer; font-weight: bold;">`
+        html += `${phaseEmoji} Week ${w.number}`
+        html += `</button>`
+      })
+      html += `</div>`
+      html += `</div>`
+
+      // DETAILED WEEKS
+      mesocycleV2.weeks.forEach((week, weekIdx) => {
+        html += `<div id="week-${weekIdx}" style="margin-bottom: 30px; padding: 20px; background: linear-gradient(135deg, rgba(102, 126, 234, 0.05) 0%, rgba(118, 75, 162, 0.05) 100%); border-radius: 5px; border-left: 4px solid #667eea;">`
+
+        // Week header
+        html += `<h3 style="color: #667eea; margin-bottom: 15px;">`
+        html += `Semana ${week.number} - ${week.phaseName}`
+        html += `</h3>`
+
+        // Week info
+        html += `<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(120px, 1fr)); gap: 10px; margin-bottom: 15px; font-size: 0.9em;">`
+        html += `<div><strong>Fase:</strong> ${week.phaseName}</div>`
+        html += `<div><strong>Intensidad:</strong> ${(week.intensityPercent * 100).toFixed(0)}%</div>`
+        html += `<div><strong>RPE:</strong> ${week.rpe}</div>`
+        html += `<div><strong>Días:</strong> ${week.days.length}</div>`
+        html += `</div>`
+
+        // Days in week
+        week.days.forEach((day, dayIdx) => {
+          html += `<div style="margin-bottom: 15px; padding: 15px; background: white; border-radius: 3px; border-left: 3px solid #764ba2;">`
+
+          html += `<h4 style="color: #667eea; margin-bottom: 8px;">🏋️ Día ${day.number}: ${day.type}</h4>`
+          html += `<div style="font-size: 0.9em; color: #666; margin-bottom: 10px;">`
+          html += `${day.metadata.totalExercises} ejercicios | ${day.metadata.totalSeries} series | ~${day.metadata.estimatedDurationMin} min`
+          html += `</div>`
+
+          // Show exercises
+          const allBlocks = [
+            { label: '🎯 Principal', block: day.principalBlock },
+            ...day.accesorioBlocks.map((b, i) => ({ label: `🔧 Accesorio ${i + 1}`, block: b })),
+            { label: '💪 Core', block: day.coreBlock }
+          ]
+
+          allBlocks.forEach(({ label, block }) => {
+            if (block && block.exercise) {
+              html += `<div style="margin-top: 10px; padding: 10px; background: #f5f5f5; border-radius: 3px;">`
+              html += `<h5 style="color: #667eea; font-size: 0.9em; margin-bottom: 5px;">${label}: ${block.exercise.nameES || block.exercise.nameEN}</h5>`
+
+              // Series details
+              html += `<div style="font-size: 0.85em; margin-top: 5px;">`
+              block.sets.forEach(set => {
+                html += `<div style="margin-bottom: 3px; line-height: 1.3;">`
+                html += `Serie ${set.set}: ${set.reps} reps × ${set.loadKg}kg (${(set.percentOf1RM * 100).toFixed(0)}%) | RPE ${set.rpe} | ${set.restSeconds}s`
+                html += `</div>`
+              })
+              html += `</div>`
+              html += `</div>`
+            }
+          })
+
+          html += `</div>`
+        })
+
+        html += `</div>`
+      })
+
+      // EXPORT OPTIONS
+      html += `<div style="margin-top: 30px; padding: 15px; background: #f5f5f5; border-radius: 5px; text-align: center;">`
+      html += `<button onclick="exportarJSON('mesocycleJSON')" style="padding: 10px 20px; background: #4caf50; color: white; border: none; border-radius: 5px; cursor: pointer; font-weight: bold; margin-right: 10px;">`
+      html += `💾 Descargar JSON`
+      html += `</button>`
+      html += `<button onclick="window.print()" style="padding: 10px 20px; background: #667eea; color: white; border: none; border-radius: 5px; cursor: pointer; font-weight: bold;">`
+      html += `🖨️ Imprimir`
+      html += `</button>`
+      html += `</div>`
+
+      // Hidden JSON for export
+      html += `<textarea id="mesocycleJSON" style="display: none;">${JSON.stringify(mesocycleV2, null, 2)}</textarea>`
+
+      html += `</div>`
+
+      document.getElementById("resultado").innerHTML = html
+
+      // Store for export
+      window.currentMesocycleV2 = mesocycleV2
+    }
+
+    function exportarJSON(textareaId) {
+      const textarea = document.getElementById(textareaId)
+      textarea.select()
+      document.execCommand('copy')
+      alert('✅ JSON copiado al portapapeles')
+    }
+  </script>
+
+
+</body>
+
+</html>
